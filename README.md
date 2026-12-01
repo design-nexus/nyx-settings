@@ -1,26 +1,22 @@
 # Settings
 
-A native control panel for NyxOS and [Omarchy](https://omarchy.org). One clean, searchable
-window for everything you'd otherwise change by editing Lua files.
+A native control panel for NyxOS. One clean, searchable window for everything you'd
+otherwise change by editing Lua files. NyxOS is the sole supported distribution.
 
 ![Settings: Sound, with the 9-band equalizer and preamp](docs/audio.png)
 
-On NyxOS, Settings comes with the system. On Omarchy:
-
-```sh
-curl -fsSL https://raw.githubusercontent.com/design-nexus/nyx-settings/main/install.sh | bash -s -- settings
-```
+On NyxOS, Settings comes with the system.
 
 ## Features
 
-- **Home**: Settings opens on an overview of this computer: model, NyxOS or Omarchy,
-  kernel and Hyprland versions, and uptime; gauges for processor, memory, disk,
-  battery and temperature; live charts of the last minute of processor, memory,
-  network and per-core use; every disk and the installed package count. It also
-  lists every update waiting to be installed (Omarchy, packages, the AUR and
-  firmware) with a one-click **Update now**, and shows the count in the sidebar.
-  Quick settings at the top switch Do not disturb and the power profile.
-  To open on the last page shown instead, see Appearance → Settings window.
+- **Home**: Settings opens on an overview of this computer: model, NyxOS, kernel and
+  Hyprland versions, and uptime; gauges for processor, memory, disk, battery and
+  temperature; live charts of the last minute of processor, memory, network and
+  per-core use; every disk and the installed package count. It also lists every
+  update waiting to be installed (system packages and firmware) with a one-click
+  **Update now**, and shows the count in the sidebar. Quick settings at the top
+  switch Do not disturb and the power profile. To open on the last page shown
+  instead, see Appearance → Settings window.
 
   ![Settings: Home](docs/home.png)
 
