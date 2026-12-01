@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apps & Defaults — Settings mockup</title>
+  <link rel="stylesheet" href="css/mock.css" />
+  <style>.main,.page-head{--section:#73daca}</style>
+  
+</head>
+<body data-boot="apps">
+  <div class="app">
+    <div class="header">
+      <div class="brand"><span class="brand-mark"></span><span class="brand-name">Settings</span></div>
+      <div class="search"><span class="search-ico" aria-hidden="true"></span><input readonly placeholder="Search all settings (Ctrl+F)" /></div>
+      <div class="header-actions"><span class="win-dots"><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><nav class="sidebar-nav" data-nav></nav></aside>
+      <main class="main">
+
+        <header class="page-head">
+          <div class="kicker">Apps &amp; Defaults</div>
+          <div class="page-head-row">
+            <h1 class="page-title" data-page-title>Defaults</h1>
+            <button type="button" class="open-config">Open config</button>
+          </div>
+          <p class="page-about" data-page-about>Which apps open links and files.</p>
+          <div class="tabs" data-tabs="#panels">
+            <button type="button" class="tab active" data-tab="defaults" data-title="Defaults" data-about="Which apps open links and files.">Defaults</button>
+            <button type="button" class="tab" data-tab="software" data-title="Software" data-about="Install and update apps.">Software</button>
+            <button type="button" class="tab" data-tab="extensions" data-title="Extensions" data-about="Extra device and app pages.">Extensions</button>
+          </div>
+        </header>
+        <div class="page-body" id="panels">
+          <div class="panel split" data-panel="defaults">
+            <div class="controls" data-main>
+              <div class="group-title">Common apps</div>
+              <div class="card app-defaults">
+                <div class="app-row"><span class="app-tile" style="--tc:#3d8ae8">Wb</span><span class="app-label">Web browser</span><select class="select"><option>Nyx Browser</option><option>Firefox</option></select></div>
+                <div class="app-row"><span class="app-tile" style="--tc:#59d45b">Ml</span><span class="app-label">Mail</span><select class="select"><option>Nyx Mail</option></select></div>
+                <div class="app-row"><span class="app-tile" style="--tc:#3cc4c9">Cal</span><span class="app-label">Calendar</span><select class="select"><option>Nyx Calendar</option></select></div>
+                <div class="app-row"><span class="app-tile" style="--tc:#9ece6a">Ft</span><span class="app-label">Terminal</span><select class="select"><option>Foot</option></select></div>
+                <div class="app-row"><span class="app-tile" style="--tc:#eeb43f">Fl</span><span class="app-label">Files</span><select class="select"><option>Nyx Files</option></select></div>
+                <div class="app-row"><span class="app-tile" style="--tc:#8b6cf0">Nt</span><span class="app-label">Text editor</span><select class="select"><option>Nyx Notepad</option></select></div>
+                <div class="app-row"><span class="app-tile" style="--tc:#c95fc6">Mu</span><span class="app-label">Music</span><select class="select"><option>Nyx Music</option></select></div>
+                <div class="app-row"><span class="app-tile" style="--tc:#f5875a">Ph</span><span class="app-label">Images</span><select class="select"><option>Nyx Photos</option></select></div>
+                <div class="app-row"><span class="app-tile" style="--tc:#f2655f">Vd</span><span class="app-label">Video</span><select class="select"><option>Nyx Video</option></select></div>
+                <div class="app-row"><span class="app-tile" style="--tc:#9ea2bf">Pd</span><span class="app-label">PDF</span><select class="select"><option>Nyx Document Viewer</option></select></div>
+                <div class="app-row"><span class="app-tile" style="--tc:#7dcfff">Ag</span><span class="app-label">Default agent<div class="row-desc">Super+Shift+Ctrl+A</div></span><select class="select"><option>cursor-agent</option><option>claude</option><option>None</option></select></div>
+              </div>
+                            <div class="card">
+                <div class="row nav" data-open="mime"><div class="row-main"><div class="row-title">By file type</div><div class="row-desc">Searchable MIME list</div></div><span class="chev">›</span></div>
+                <div class="row nav" onclick="location.href='ai.html#agents'"><div class="row-main"><div class="row-title">Agents settings</div><div class="row-desc">Notifications &amp; quotas</div></div><span class="chev">›</span></div>
+              </div>
+            </div>
+            <div class="subpanel" data-sub="mime">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">By file type</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Search</div></div><input class="select" style="min-width:180px" placeholder="pdf, image, zip…" readonly /></div>
+                <div class="row"><div class="row-main"><div class="row-title">application/pdf</div></div><select class="select"><option>Nyx Document Viewer</option></select></div>
+                <div class="row"><div class="row-main"><div class="row-title">image/*</div></div><select class="select"><option>Nyx Photos</option></select></div>
+                <div class="row"><div class="row-main"><div class="row-title">video/*</div></div><select class="select"><option>Nyx Video</option></select></div>
+                <div class="row"><div class="row-main"><div class="row-title">application/zip</div></div><select class="select"><option>Nyx Files</option></select></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">What opens</span></div>
+              <div class="preview-stage">
+                <div class="teach-preview">
+                  <div class="consequence">Click a web link → Nyx Browser. Drop a PDF → Document Viewer.</div>
+                  <div class="app-icons">
+                    <div class="ai"><b style="--tc:#3d8ae8">Wb</b>Browser</div>
+                    <div class="ai"><b style="--tc:#59d45b">Ml</b>Mail</div>
+                    <div class="ai"><b style="--tc:#eeb43f">Fl</b>Files</div>
+                    <div class="ai"><b style="--tc:#9ece6a">Ft</b>Term</div>
+                    <div class="ai"><b style="--tc:#8b6cf0">Nt</b>Notes</div>
+                    <div class="ai"><b style="--tc:#c95fc6">Mu</b>Music</div>
+                    <div class="ai"><b style="--tc:#3cc4c9">Cal</b>Cal</div>
+                    <div class="ai"><b style="--tc:#7dcfff">Ag</b>Agent</div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Web links</div></div><span class="row-desc">Nyx Browser</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">mailto:</div></div><span class="row-desc">Nyx Mail</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Folders</div></div><span class="row-desc">Nyx Files</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">.txt</div></div><span class="row-desc">Nyx Notepad</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="panel split" data-panel="software" hidden>
+            <div class="controls">
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Updates</div><div class="row-desc">1 waiting</div></div><button type="button" class="btn primary"><span class="btn-ico download" aria-hidden="true"></span> Update</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">For you</div><div class="row-desc">Your account</div></div><button type="button" class="btn"><span class="btn-ico browse" aria-hidden="true"></span> Browse</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">For everyone</div><div class="row-desc">System-wide</div></div><button type="button" class="btn"><span class="btn-ico browse" aria-hidden="true"></span> Browse</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Open Store</div></div><button type="button" class="btn"><span class="btn-ico open" aria-hidden="true"></span> Open</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Installed apps</div></div><button type="button" class="btn"><span class="btn-ico manage" aria-hidden="true"></span> Manage</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Allow unfree software</div></div><button type="button" class="toggle"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Flatpak</div><div class="row-desc">Optional</div></div><button type="button" class="toggle"></button></div>
+              </div>
+              <div class="group-title">Recently updated</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Nyx Browser</div><div class="row-desc">Yesterday</div></div></div>
+                <div class="row"><div class="row-main"><div class="row-title">System Manager</div><div class="row-desc">3 days ago</div></div></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Store</span></div>
+              <div class="preview-stage">
+                <div class="teach-preview">
+                  <div class="consequence">1 update waiting · checked just now.</div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Nyx Settings</div><div class="row-desc">System package</div></div><span class="row-desc">Update</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Foot</div><div class="row-desc">Terminal</div></div><span class="row-desc">Up to date</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Store</div><div class="row-desc">Browse apps for you or everyone</div></div><span class="row-desc">Open</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="panel split" data-panel="extensions" hidden>
+            <div class="controls">
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">ASUS</div><div class="row-desc">Lands in Power / laptop</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Logitech</div><div class="row-desc">Lands in Input</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Agents</div><div class="row-desc">Lands in AI</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Check for updates</div></div><button type="button" class="btn"><span class="btn-ico check" aria-hidden="true"></span> Check</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Add from GitHub</div></div><button type="button" class="btn"><span class="btn-ico plus" aria-hidden="true"></span> Add</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Get more</div></div><button type="button" class="btn accent"><span class="btn-ico browse" aria-hidden="true"></span> Browse</button></div>
+              </div>
+              <p class="group-note">Extensions appear under the category they declare — AI, Input, Power, and so on.</p>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Where they appear</span></div>
+              <div class="preview-stage">
+                <div class="teach-preview">
+                  <div class="consequence">An extension’s pages show up in the category they belong to — not a catch-all list.</div>
+                  <div class="route-preview" style="padding:0;height:auto">
+                    <div class="route-step"><span class="dot"></span><div class="row-main"><div class="row-title">ASUS → Power</div><div class="row-desc">Laptop controls</div></div></div>
+                    <div class="route-step"><span class="dot"></span><div class="row-main"><div class="row-title">Logitech → Input</div><div class="row-desc">Mice and keyboards</div></div></div>
+                    <div class="route-step"><span class="dot"></span><div class="row-main"><div class="row-title">Agents → AI</div><div class="row-desc">Quotas and sessions</div></div></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </div>
+  <script src="js/shell.js"></script>
+</body>
+</html>

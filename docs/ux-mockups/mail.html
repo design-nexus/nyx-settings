@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mail — Design 3.0 mockup</title>
+  <link rel="stylesheet" href="css/mock.css" />
+  <link rel="stylesheet" href="css/apps.css" />
+  <style>
+    body { --section: #59d45b; }
+    .brand-mark { background: linear-gradient(145deg, #7ae07a, #2f9e44); }
+  </style>
+</head>
+<body class="app-revamp" data-app="mail">
+  <div class="app">
+    <div class="header">
+      <div class="hdr-cluster">
+        <div class="brand"><span class="brand-mark"></span><span class="brand-name">Mail</span></div>
+        <button type="button" class="btn flat" title="Collapse the sidebar (Ctrl+B)" aria-label="Sidebar">☰</button>
+      </div>
+      <div class="search"><span class="search-ico" aria-hidden="true"></span><input readonly placeholder="Search mail" /><span class="hdr-hint">Ctrl F</span></div>
+      <div class="header-actions">
+        <button type="button" class="btn primary"><span class="btn-ico plus" aria-hidden="true"></span> Compose<span class="hdr-hint">Ctrl N</span></button>
+        <button type="button" class="btn flat" title="Settings" aria-label="Settings">⚙</button>
+        <nav class="app-switch" aria-label="Apps"><a href="files.html">Files</a><a href="mail.html" class="on">Mail</a></nav>
+        <span class="win-dots"><i></i><i></i><i></i></span>
+      </div>
+    </div>
+    <div class="body app-shell">
+      <aside class="app-rail" aria-label="Mailboxes">
+        <button type="button" class="rail-item"><span class="rail-ico inbox" aria-hidden="true"></span>Imbox<span class="count">3</span></button>
+        <button type="button" class="rail-item"><span class="rail-ico feed" aria-hidden="true"></span>The Feed<span class="count">18</span></button>
+        <button type="button" class="rail-item on"><span class="rail-ico trail" aria-hidden="true"></span>Paper Trail</button>
+        <button type="button" class="rail-item"><span class="rail-ico screen" aria-hidden="true"></span>Screener<span class="count">2</span></button>
+        <div class="rail-label">Later</div>
+        <button type="button" class="rail-item"><span class="rail-ico snooze" aria-hidden="true"></span>Snoozed</button>
+        <button type="button" class="rail-item"><span class="rail-ico star" aria-hidden="true"></span>Set aside</button>
+        <button type="button" class="rail-item"><span class="rail-ico draft" aria-hidden="true"></span>Drafts<span class="count">1</span></button>
+        <div class="rail-label">All accounts</div>
+        <button type="button" class="rail-item"><span class="rail-ico inbox" aria-hidden="true"></span>Inbox</button>
+        <button type="button" class="rail-item"><span class="rail-ico send" aria-hidden="true"></span>Sent</button>
+        <button type="button" class="rail-item"><span class="rail-ico folder" aria-hidden="true"></span>Archive</button>
+        <button type="button" class="rail-item"><span class="rail-ico trash" aria-hidden="true"></span>Trash</button>
+        <div class="rail-label">ken@nocturne</div>
+        <button type="button" class="rail-item"><span class="rail-ico inbox" aria-hidden="true"></span>Inbox</button>
+        <button type="button" class="rail-item"><span class="rail-ico folder" aria-hidden="true"></span>Receipts</button>
+        <div class="rail-foot"><strong>Up to date</strong> · checked just now</div>
+      </aside>
+      <div class="app-main">
+        <div class="mail-toolbar">
+          <h2>Paper Trail</h2>
+          <span class="stat">24 conversations</span>
+          <div class="seg-view" style="margin-left:auto" role="radiogroup" aria-label="Filter">
+            <button type="button" class="active">All</button>
+            <button type="button">Unread</button>
+          </div>
+        </div>
+        <div class="mail-work">
+          <div class="mail-list" role="listbox" aria-label="Conversations">
+            <button type="button" class="mail-item unread on" role="option" aria-selected="true">
+              <span class="dot"></span>
+              <span>
+                <div class="mi-from">NyxOS</div>
+                <div class="mi-sub">Firmware update is ready</div>
+                <div class="mi-preview">UEFI dbx is waiting. Open Settings → Home when you’re ready to install.</div>
+              </span>
+              <span class="mi-time">9:14 AM</span>
+              <span class="mi-actions"><span class="btn flat">Archive</span><span class="btn flat">Read</span></span>
+            </button>
+            <button type="button" class="mail-item unread" role="option">
+              <span class="dot"></span>
+              <span>
+                <div class="mi-from">GitHub</div>
+                <div class="mi-sub">[nyx-settings] PR checks passed</div>
+                <div class="mi-preview">All checks have passed on polish-pass-2.</div>
+              </span>
+              <span class="mi-time">8:02 AM</span>
+              <span class="mi-actions"><span class="btn flat">Archive</span><span class="btn flat">Read</span></span>
+            </button>
+            <button type="button" class="mail-item" role="option">
+              <span class="dot"></span>
+              <span>
+                <div class="mi-from">Nextcloud</div>
+                <div class="mi-sub">3 files finished syncing</div>
+                <div class="mi-preview">ux-mockups, Design-3.0.pdf, and desk-crop.png are on Nocturne.</div>
+              </span>
+              <span class="mi-time">Yesterday</span>
+              <span class="mi-actions"><span class="btn flat">Archive</span><span class="btn flat">Unread</span></span>
+            </button>
+            <button type="button" class="mail-item" role="option">
+              <span class="dot"></span>
+              <span>
+                <div class="mi-from">Tailscale</div>
+                <div class="mi-sub">New device: Pixel 9</div>
+                <div class="mi-preview">A device joined your tailnet. Approve it in Network → Connected Devices.</div>
+              </span>
+              <span class="mi-time">Mon</span>
+            </button>
+            <button type="button" class="mail-item" role="option">
+              <span class="dot"></span>
+              <span>
+                <div class="mi-from">Bank</div>
+                <div class="mi-sub">Your statement is ready</div>
+                <div class="mi-preview">November statement · PDF attached</div>
+              </span>
+              <span class="mi-time">Sun</span>
+            </button>
+          </div>
+          <article class="mail-read">
+            <div class="mr-bar">
+              <button type="button" class="btn primary"><span class="btn-ico reply" aria-hidden="true"></span> Reply</button>
+              <button type="button" class="btn">Reply all</button>
+              <button type="button" class="btn">Forward</button>
+              <button type="button" class="btn flat">Archive</button>
+              <button type="button" class="btn flat">Snooze</button>
+              <button type="button" class="btn flat"><span class="btn-ico trash" aria-hidden="true"></span></button>
+            </div>
+            <h1 class="mr-subject">Firmware update is ready</h1>
+            <div class="mail-msg">
+              <div class="mm-top">
+                <div class="mm-av">Nx</div>
+                <div>
+                  <div class="mm-name">NyxOS</div>
+                  <div class="mm-addr">updates@nyxos.local · To me</div>
+                </div>
+                <div class="mm-when">Today 9:14 AM</div>
+              </div>
+              <div class="mm-body">
+                <p>Hi Ken,</p>
+                <p>A firmware update (UEFI dbx) is ready on Nocturne. It won’t install until you confirm it in Settings.</p>
+                <p>Open <strong>Settings → Home</strong>, then choose Update when you’re plugged in.</p>
+                <p>— NyxOS</p>
+              </div>
+            </div>
+            <div class="mail-reply">Reply to NyxOS… <span class="hdr-hint">R</span></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="js/shell.js"></script>
+  <script>
+    document.querySelectorAll(".seg-view button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        b.parentElement.querySelectorAll("button").forEach(function (x) { x.classList.remove("active"); });
+        b.classList.add("active");
+      });
+    });
+    document.querySelectorAll(".app-rail .rail-item").forEach(function (b) {
+      b.addEventListener("click", function () {
+        document.querySelectorAll(".app-rail .rail-item").forEach(function (x) { x.classList.remove("on"); });
+        b.classList.add("on");
+      });
+    });
+    document.querySelectorAll(".mail-item").forEach(function (b) {
+      b.addEventListener("click", function () {
+        document.querySelectorAll(".mail-item").forEach(function (x) {
+          x.classList.remove("on");
+          x.setAttribute("aria-selected", "false");
+        });
+        b.classList.add("on");
+        b.setAttribute("aria-selected", "true");
+        b.classList.remove("unread");
+        var sub = b.querySelector(".mi-sub");
+        var from = b.querySelector(".mi-from");
+        if (sub) document.querySelector(".mr-subject").textContent = sub.textContent;
+        if (from) {
+          document.querySelector(".mm-name").textContent = from.textContent;
+          document.querySelector(".mm-av").textContent = from.textContent.slice(0, 2);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

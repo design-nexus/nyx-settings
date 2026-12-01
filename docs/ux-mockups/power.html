@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Power — Settings mockup</title>
+  <link rel="stylesheet" href="css/mock.css" />
+  <style>.main,.page-head{--section:#9ece6a}</style>
+  
+</head>
+<body data-boot="power">
+  <div class="app">
+    <div class="header">
+      <div class="brand"><span class="brand-mark"></span><span class="brand-name">Settings</span></div>
+      <div class="search"><span class="search-ico" aria-hidden="true"></span><input readonly placeholder="Search all settings (Ctrl+F)" /></div>
+      <div class="header-actions"><span class="win-dots"><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><nav class="sidebar-nav" data-nav></nav></aside>
+      <main class="main">
+
+        <header class="page-head">
+          <div class="kicker">Power</div>
+          <div class="page-head-row">
+            <h1 class="page-title">Power &amp; Battery</h1>
+            <button type="button" class="open-config">Open config</button>
+          </div>
+          <p class="page-about">Power profiles, battery care, brightness, lid, and graphics.</p>
+        </header>
+        <div class="page-body">
+          <div class="split">
+            <div class="controls" data-main>
+              <div>
+                <div class="group-title">Power profile</div>
+                <div class="pwr-profiles" role="radiogroup" aria-label="Power profile" data-choice>
+                  <button type="button" class="pwr-profile" role="radio" data-profile="Quiet" aria-checked="false">
+                    <span class="pwr-profile-icon ic-quiet" aria-hidden="true"></span>
+                    <span class="pwr-profile-name">Quiet</span>
+                    <span class="pwr-profile-about">Cooler and quieter</span>
+                  </button>
+                  <button type="button" class="pwr-profile" role="radio" data-profile="Balanced" aria-checked="false">
+                    <span class="pwr-profile-icon ic-balanced" aria-hidden="true"></span>
+                    <span class="pwr-profile-name">Balanced</span>
+                    <span class="pwr-profile-about">For most things</span>
+                  </button>
+                  <button type="button" class="pwr-profile on" role="radio" data-profile="Fast" aria-checked="true">
+                    <span class="pwr-profile-icon ic-fast" aria-hidden="true"></span>
+                    <span class="pwr-profile-name">Fast</span>
+                    <span class="pwr-profile-about">Fastest, warmest</span>
+                  </button>
+                </div>
+                <div class="card" style="margin-top:10px">
+                  <div class="row"><div class="row-main"><div class="row-title">When plugged in</div></div><select class="select"><option>Fast</option><option>Balanced</option><option>Quiet</option></select></div>
+                  <div class="row"><div class="row-main"><div class="row-title">On battery</div></div><select class="select"><option>Balanced</option><option>Quiet</option><option>Fast</option></select></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Battery</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Charge limit</div><div class="row-desc">Stop at 80% to save the battery</div></div><button type="button" class="toggle on"></button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Show percentage in the bar</div></div><button type="button" class="toggle on"></button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Low battery warning</div><div class="row-desc">At 20% and 10%</div></div><button type="button" class="toggle on"></button></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Brightness</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Display</div></div>
+                    <div class="slider" style="min-width:160px"><div class="track"><div class="fill" style="width:68%"></div><div class="thumb" style="left:68%"></div></div><span class="val">68%</span></div></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Keyboard</div></div>
+                    <div class="slider" style="min-width:160px"><div class="track"><div class="fill" style="width:40%"></div><div class="thumb" style="left:40%"></div></div><span class="val">40%</span></div></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Auto brightness</div></div><button type="button" class="toggle"></button></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">On battery</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Dim screen sooner</div></div><button type="button" class="toggle on"></button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Prefer Quiet profile</div></div><button type="button" class="toggle"></button></div>
+                </div>
+              </div>
+              <div class="card">
+                <div class="row nav" data-open="lid"><div class="row-main"><div class="row-title">Lid and power button</div><div class="row-desc">Close lid, power key</div></div><span class="chev">›</span></div>
+                <div class="row nav" data-open="session"><div class="row-main"><div class="row-title">Lock, sleep and shut down</div><div class="row-desc">Also on Security → Lock Screen</div></div><span class="chev">›</span></div>
+                <div class="row nav" data-open="graphics"><div class="row-main"><div class="row-title">Graphics</div><div class="row-desc">Hybrid / iGPU</div></div><span class="chev">›</span></div>
+              </div>
+              <div class="cross-links">
+                <a class="btn flat" href="security.html#lock"><span class="btn-ico lock" aria-hidden="true"></span> Lock Screen</a>
+                <a class="btn flat" href="displays.html#displays"><span class="btn-ico manage" aria-hidden="true"></span> Closed-lid display</a>
+              </div>
+            </div>
+            <div class="subpanel" data-sub="lid">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">Lid and power button</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">When the lid closes</div><div class="row-desc">On battery</div></div><select class="select"><option>Sleep</option><option>Lock</option><option>Do nothing</option></select></div>
+                <div class="row"><div class="row-main"><div class="row-title">When the lid closes on power</div></div><select class="select"><option>Sleep</option><option>Do nothing</option></select></div>
+                <div class="row"><div class="row-main"><div class="row-title">Power button</div></div><select class="select"><option>Power off</option><option>Sleep</option><option>Lock</option></select></div>
+              </div>
+              <div class="cross-links"><a class="btn flat" href="displays.html#displays"><span class="btn-ico manage" aria-hidden="true"></span> Keep screen on when closed</a></div>
+            </div>
+            <div class="subpanel" data-sub="session">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">Lock, sleep and shut down</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Lock</div></div><button type="button" class="btn"><span class="btn-ico lock" aria-hidden="true"></span> Lock</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Sleep</div></div><button type="button" class="btn"><span class="btn-ico sleep" aria-hidden="true"></span> Sleep</button></div>
+                <div class="row nav" onclick="location.href='security.html#lock'"><div class="row-main"><div class="row-title">Timing and lock screen</div><div class="row-desc">Security → Lock Screen</div></div><span class="chev">›</span></div>
+              </div>
+            </div>
+            <div class="subpanel" data-sub="graphics">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">Graphics</div>
+              <div class="choice-grid" data-choice>
+                <button type="button" class="choice-card on"><span class="cc-icon glyph ic-hybrid" aria-hidden="true"></span><span class="cc-name">Hybrid</span><span class="cc-about">Both GPUs</span></button>
+                <button type="button" class="choice-card"><span class="cc-icon glyph ic-igpu" aria-hidden="true"></span><span class="cc-name">Integrated</span><span class="cc-about">Quieter</span></button>
+                <button type="button" class="choice-card"><span class="cc-icon glyph ic-dgpu" aria-hidden="true"></span><span class="cc-name">Discrete</span><span class="cc-about">Full GPU</span></button>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Battery</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="bat-ring" style="--p:80"><div class="inner"><div class="pct">80%</div><div class="row-desc">Limited</div></div></div>
+                  <div class="rich-metric-row">
+                    <div class="rich-metric"><div class="n" data-pwr-label>Fast</div><div class="l">Profile</div></div>
+                    <div class="rich-metric"><div class="n">Good</div><div class="l">Health</div></div>
+                    <div class="rich-metric"><div class="n">AC</div><div class="l">Power</div></div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Charge limit</div><div class="row-desc">Stops at 80%</div></div><span class="chip active">On</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Estimated</div></div><span class="row-desc">On charge limit</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </div>
+  <script src="js/shell.js"></script>
+  <script>
+    document.querySelectorAll(".pwr-profile").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var label = document.querySelector("[data-pwr-label]");
+        if (label) label.textContent = b.getAttribute("data-profile");
+      });
+    });
+  </script>
+</body>
+</html>

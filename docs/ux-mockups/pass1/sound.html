@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sound — Settings mockup</title>
+  <link rel="stylesheet" href="css/mock.css" />
+  <style>.main,.page-head{--section:#e0af68}</style>
+</head>
+<body data-boot="sound">
+  <div class="app">
+    <div class="header">
+      <div class="brand"><span class="brand-mark"></span><span class="brand-name">Settings</span></div>
+      <div class="search"><span class="search-ico" aria-hidden="true"></span><input readonly placeholder="Search all settings (Ctrl+F)" /></div>
+      <div class="header-actions"><span class="win-dots"><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><nav class="sidebar-nav" data-nav></nav></aside>
+      <main class="main">
+
+        <header class="page-head">
+          <div class="kicker">Sound</div>
+          <div class="page-head-row">
+            <h1 class="page-title">Sound</h1>
+            <button type="button" class="open-config">Open config</button>
+          </div>
+          <p class="page-about">Volume, devices, and equalizer.</p>
+        </header>
+        <div class="page-body">
+          <div class="split">
+            <div class="controls" data-main>
+              <div>
+                <div class="group-title">Plays through</div>
+                <div class="device-list" data-choice>
+                  <button type="button" class="device-card on">
+                    <span class="dc-glyph">SP</span>
+                    <span class="dc-main"><span class="dc-title">Built-in Speakers</span><span class="dc-desc">Built in</span></span>
+                    <span class="dc-mark">In use</span>
+                  </button>
+                  <button type="button" class="device-card">
+                    <span class="dc-glyph">BT</span>
+                    <span class="dc-main"><span class="dc-title">WH-1000XM5</span><span class="dc-desc">Bluetooth</span></span>
+                    <span class="dc-mark">Available</span>
+                  </button>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Volume</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Volume</div></div>
+                    <div class="slider" style="min-width:160px"><div class="track"><div class="fill" style="width:50%"></div><div class="thumb" style="left:50%"></div></div><span class="val">50%</span></div></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Maximum volume</div><div class="row-desc">Above 100% can distort</div></div>
+                    <div class="slider" style="min-width:160px"><div class="track"><div class="fill" style="width:100%"></div><div class="thumb" style="left:100%"></div></div><span class="val">100%</span></div></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Microphone</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Microphone</div></div><select class="select"><option>Built-in Mic</option><option>WH-1000XM5</option></select></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Input level</div></div>
+                    <div class="slider" style="min-width:160px"><div class="track"><div class="fill" style="width:65%"></div><div class="thumb" style="left:65%"></div></div><span class="val">65%</span></div></div>
+                </div>
+              </div>
+              <div class="card">
+                <div class="row nav"><div class="row-main"><div class="row-title">Apps playing sound</div></div><span class="chev">›</span></div>
+                <div class="row nav"><div class="row-main"><div class="row-title">Remembered devices</div><div class="row-desc">2</div></div><span class="chev">›</span></div>
+                <div class="row nav"><div class="row-main"><div class="row-title">Troubleshooting</div><div class="row-desc">Restart sound</div></div><span class="chev">›</span></div>
+              </div>
+              <div>
+                <div class="group-title">Equalizer</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Equalizer</div><div class="row-desc">Bands on the right</div></div><button type="button" class="toggle on"></button></div>
+                  <div class="eq-presets" data-chips>
+                    <button type="button" class="chip">Bass</button>
+                    <button type="button" class="chip">Voice</button>
+                    <button type="button" class="chip active">Custom</button>
+                    <button type="button" class="chip">Flat</button>
+                    <button type="button" class="chip">Laptop</button>
+                  </div>
+                  <div class="row"><div class="row-main"><div class="row-title">Save as a preset</div></div><button type="button" class="btn"><span class="btn-ico save" aria-hidden="true"></span> Save</button></div>
+                  <div class="row nav" data-open="eq-fine"><div class="row-main"><div class="row-title">Fine tune</div><div class="row-desc">Preamp and nine bands</div></div><span class="chev">›</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="subpanel" data-sub="eq-fine">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">Fine tune</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Preamp</div></div><span class="val">0.0</span></div>
+                <div class="row"><div class="row-main"><div class="row-title">31 Hz</div></div><span class="val">+3.0</span></div>
+                <div class="row"><div class="row-main"><div class="row-title">62 Hz</div></div><span class="val">+1.0</span></div>
+                <div class="row"><div class="row-main"><div class="row-title">125 Hz</div></div><span class="val">0.0</span></div>
+                <div class="row"><div class="row-main"><div class="row-title">Reset bands</div></div><button type="button" class="btn"><span class="btn-ico reset" aria-hidden="true"></span> Reset</button></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Equalizer</span><button type="button" class="btn flat">Reset</button></div>
+              <div class="preview-stage">
+                <div class="rich-preview" style="padding-bottom:10px">
+                  <div class="level-meters">
+                    <div class="level"><div class="row-title">Output</div><div class="bars"><i style="height:40%"></i><i style="height:55%"></i><i style="height:70%"></i><i style="height:48%"></i><i style="height:62%"></i><i style="height:35%"></i><i style="height:50%"></i><i style="height:44%"></i></div></div>
+                    <div class="level"><div class="row-title">Input</div><div class="bars"><i style="height:20%"></i><i style="height:28%"></i><i style="height:22%"></i><i style="height:30%"></i><i style="height:18%"></i><i style="height:25%"></i><i style="height:15%"></i><i style="height:12%"></i></div></div>
+                  </div>
+                  <div class="eq-preview" style="height:220px;border-radius:12px;overflow:hidden">
+                    <div class="band"><div class="bar" style="height:40%"></div><small>PRE</small></div>
+                    <div class="band"><div class="bar" style="height:70%"></div><small>31</small></div>
+                    <div class="band"><div class="bar" style="height:55%"></div><small>62</small></div>
+                    <div class="band"><div class="bar" style="height:48%"></div><small>125</small></div>
+                    <div class="band"><div class="bar" style="height:52%"></div><small>250</small></div>
+                    <div class="band"><div class="bar" style="height:60%"></div><small>500</small></div>
+                    <div class="band"><div class="bar" style="height:75%"></div><small>1k</small></div>
+                    <div class="band"><div class="bar" style="height:68%"></div><small>2k</small></div>
+                    <div class="band"><div class="bar" style="height:58%"></div><small>4k</small></div>
+                    <div class="band"><div class="bar" style="height:45%"></div><small>8k</small></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </div>
+  <script src="js/shell.js"></script>
+<script>SettingsMock.wireChoices && SettingsMock.wireChoices();</script>
+</body>
+</html>

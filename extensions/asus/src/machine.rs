@@ -74,6 +74,8 @@ pub fn describe() -> Value {
     if asus::has_screenpad() {
         groups.push(screenpad());
     }
+    let _ = crate::keys::sync_hypr(true);
+    groups.push(crate::keys::group());
     if let Some(g) = advanced(&attrs) {
         groups.push(g);
     }
@@ -564,6 +566,7 @@ pub fn set(key: &str, value: &str) -> Result<Option<Value>> {
             asus::armoury_set(name, n)?;
             Ok(if meta(name).restart { toast("Restart to apply this change") } else { None })
         }
+        k if k.starts_with("key:") || k.starts_with("key-cmd:") => crate::keys::set(k, value),
         _ => bail!("unknown setting {key}"),
     }
 }

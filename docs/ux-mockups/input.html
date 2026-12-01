@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Input — Settings mockup</title>
+  <link rel="stylesheet" href="css/mock.css" />
+  <style>.main,.page-head{--section:#9ece6a}</style>
+</head>
+<body data-boot="input">
+  <div class="app">
+    <div class="header">
+      <div class="brand"><span class="brand-mark"></span><span class="brand-name">Settings</span></div>
+      <div class="search"><span class="search-ico" aria-hidden="true"></span><input readonly placeholder="Search all settings (Ctrl+F)" /></div>
+      <div class="header-actions"><span class="win-dots"><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><nav class="sidebar-nav" data-nav></nav></aside>
+      <main class="main">
+
+        <header class="page-head">
+          <div class="kicker">Input</div>
+          <div class="page-head-row">
+            <h1 class="page-title" data-page-title>Keyboard</h1>
+            <button type="button" class="open-config">Open config</button>
+          </div>
+          <p class="page-about" data-page-about>Layouts, repeat, and Caps Lock.</p>
+          <div class="tabs" data-tabs="#panels">
+            <button type="button" class="tab active" data-tab="keyboard" data-title="Keyboard" data-about="Layouts, repeat, and Caps Lock.">Keyboard</button>
+            <button type="button" class="tab" data-tab="mouse" data-title="Mouse" data-about="Speed, scrolling, and buttons.">Mouse</button>
+            <button type="button" class="tab" data-tab="trackpad" data-title="Trackpad" data-about="Tapping, scrolling, and gestures.">Trackpad</button>
+            <button type="button" class="tab" data-tab="shortcuts" data-title="Shortcuts" data-about="Every shortcut, plus your own.">Shortcuts</button>
+          </div>
+        </header>
+        <div class="page-body" id="panels">
+          <div class="panel split" data-panel="keyboard">
+            <div class="controls">
+              <div class="group-title">Layouts</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">English (US)</div><div class="row-desc">Default</div></div><button type="button" class="btn"><span class="btn-ico remove" aria-hidden="true"></span> Remove</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Add a layout</div></div><button type="button" class="btn accent"><span class="btn-ico plus" aria-hidden="true"></span> Add</button></div>
+              </div>
+              <div class="group-title">Typing</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Key repeat</div></div>
+                  <div class="slider" style="min-width:140px"><div class="track"><div class="fill" style="width:55%"></div><div class="thumb" style="left:55%"></div></div><span class="val">Med</span></div></div>
+                <div class="row"><div class="row-main"><div class="row-title">Delay until repeat</div></div>
+                  <div class="slider" style="min-width:140px"><div class="track"><div class="fill" style="width:40%"></div><div class="thumb" style="left:40%"></div></div><span class="val">Med</span></div></div>
+                <div class="row"><div class="row-main"><div class="row-title">Caps Lock</div></div>
+                  <div class="seg"><button type="button" class="active">Caps</button><button type="button">Esc</button><button type="button">Ctrl</button></div></div>
+                <div class="row"><div class="row-main"><div class="row-title">Compose key</div></div><select class="select"><option>Off</option><option>Right Alt</option></select></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Keyboard</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="kb-board">
+                    <div class="kb-row"><span>Esc</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span></div>
+                    <div class="kb-row"><span class="wide">Tab</span><span>Q</span><span>W</span><span>E</span><span>R</span><span>T</span><span>Y</span><span>U</span><span>I</span><span>O</span><span>P</span></div>
+                    <div class="kb-row"><span class="wide on">Caps</span><span>A</span><span>S</span><span>D</span><span>F</span><span>G</span><span>H</span><span>J</span><span>K</span><span>L</span></div>
+                    <div class="kb-row"><span class="wide">Shift</span><span>Z</span><span>X</span><span>C</span><span>V</span><span>B</span><span>N</span><span>M</span><span class="wide">Shift</span></div>
+                    <div class="kb-row"><span>Ctrl</span><span>Super</span><span>Alt</span><span class="space">Space</span><span>Alt</span><span>Ctrl</span></div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Layout</div></div><span class="row-desc">English (US)</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Repeat</div></div><span class="row-desc">Medium</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="panel split" data-panel="mouse" hidden>
+            <div class="controls">
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Pointer speed</div></div>
+                  <div class="slider" style="min-width:150px"><div class="track"><div class="fill" style="width:50%"></div><div class="thumb" style="left:50%"></div></div><span class="val">50%</span></div></div>
+                <div class="row"><div class="row-main"><div class="row-title">Acceleration</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Natural scrolling</div></div><button type="button" class="toggle"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Left-handed</div></div><button type="button" class="toggle"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Scroll speed</div></div>
+                  <div class="slider" style="min-width:150px"><div class="track"><div class="fill" style="width:45%"></div><div class="thumb" style="left:45%"></div></div><span class="val">45%</span></div></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Pointer</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="rich-hero">
+                    <div style="width:72px;height:72px;border-radius:50%;border:2px solid var(--section);box-shadow:0 0 0 14px color-mix(in srgb,var(--section) 18%,transparent)"></div>
+                    <div class="sub">Move the mouse to feel speed</div>
+                  </div>
+                  <div class="rich-metric-row">
+                    <div class="rich-metric"><div class="n">50%</div><div class="l">Speed</div></div>
+                    <div class="rich-metric"><div class="n">On</div><div class="l">Accel</div></div>
+                    <div class="rich-metric"><div class="n">Off</div><div class="l">Natural</div></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="panel split" data-panel="trackpad" hidden>
+            <div class="controls">
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Tap to click</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Natural scrolling</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Disable while typing</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Click pressure</div></div>
+                  <div class="slider" style="min-width:140px"><div class="track"><div class="fill" style="width:40%"></div><div class="thumb" style="left:40%"></div></div><span class="val">Med</span></div></div>
+              </div>
+              <div class="group-title">Gestures</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Three fingers</div><div class="row-desc">Switch workspace</div></div><select class="select"><option>Workspaces</option><option>Off</option></select></div>
+                <div class="row"><div class="row-main"><div class="row-title">Four fingers</div><div class="row-desc">Overview</div></div><select class="select"><option>Overview</option><option>Off</option></select></div>
+                <div class="row nav"><div class="row-main"><div class="row-title">More</div><div class="row-desc">Drag lock, middle-click, 3-finger drag</div></div><span class="chev">›</span></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Trackpad</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="trackpad-viz"></div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Tap to click</div></div><span class="chip active">On</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">3 fingers</div></div><span class="row-desc">Workspaces</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="panel split" data-panel="shortcuts" hidden>
+            <div class="controls">
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Search shortcuts</div></div><input class="select" style="min-width:160px" placeholder="Find a shortcut" readonly /></div>
+              </div>
+              <div class="group-title">Common</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Terminal</div></div><span class="chip">Super+Enter</span></div>
+                <div class="row"><div class="row-main"><div class="row-title">Launcher</div></div><span class="chip">Super+Space</span></div>
+                <div class="row"><div class="row-main"><div class="row-title">Close window</div></div><span class="chip">Super+W</span></div>
+                <div class="row"><div class="row-main"><div class="row-title">Lock</div></div><span class="chip">Super+L</span></div>
+                <div class="row"><div class="row-main"><div class="row-title">Add a shortcut</div></div><button type="button" class="btn accent"><span class="btn-ico plus" aria-hidden="true"></span> Add</button></div>
+                <div class="row nav"><div class="row-main"><div class="row-title">Turned off</div><div class="row-desc">Disabled binds</div></div><span class="chev">›</span></div>
+                <div class="row nav"><div class="row-main"><div class="row-title">All shortcuts</div><div class="row-desc">Every category</div></div><span class="chev">›</span></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Shortcuts</span></div>
+              <div class="preview-stage"><div class="teach-preview">
+                <div class="consequence">Shortcuts you add show here with their keys.</div>
+                <div class="rich-card">
+                  <div class="row"><div class="row-main"><div class="row-title">Launch Terminal</div></div><span class="row-desc">Super+Return</span></div>
+                  <div class="row"><div class="row-main"><div class="row-title">App launcher</div></div><span class="row-desc">Super+Space</span></div>
+                </div>
+              </div></div></div>
+            </aside>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </div>
+  <script src="js/shell.js"></script>
+</body>
+</html>

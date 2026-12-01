@@ -357,14 +357,14 @@ pub fn set(key: &str, value: &str) -> Result<Option<Value>> {
         }
         "slash" => {
             let flag = if bool_arg(value)? { "--enable" } else { "--disable" };
-            asus::apply(args(&["slash", "set", flag])).map(|_| None)
+            asus::apply(args(&["slash", flag])).map(|_| None)
         }
-        "slash-mode" => asus::apply(args(&["slash", "set", "--mode", value])).map(|_| None),
+        "slash-mode" => asus::apply(args(&["slash", "--mode", value])).map(|_| None),
         "slash-brightness" => {
             let raw = ((num_arg(value)? as f64) * 2.55).round() as i64;
-            asus::apply(vec!["slash".into(), "set".into(), "-l".into(), raw.to_string()]).map(|_| None)
+            asus::apply(vec!["slash".into(), "-l".into(), raw.to_string()]).map(|_| None)
         }
-        "slash-interval" => asus::apply(vec!["slash".into(), "set".into(), "--interval".into(), num_arg(value)?.to_string()]).map(|_| None),
+        "slash-interval" => asus::apply(vec!["slash".into(), "--interval".into(), num_arg(value)?.to_string()]).map(|_| None),
         "slash-when" => {
             let s = asus::slash();
             let was = [s.on_boot, s.on_shutdown, s.on_sleep, s.on_battery];
@@ -374,12 +374,12 @@ pub fn set(key: &str, value: &str) -> Result<Option<Value>> {
                 if let Some(n) = now.get(i)
                     && *n != was[i]
                 {
-                    asus::apply(vec!["slash".into(), "set".into(), flag.to_string(), n.to_string()])?;
+                    asus::apply(vec!["slash".into(), flag.to_string(), n.to_string()])?;
                 }
             }
             Ok(None)
         }
-        "slash-warning" => asus::apply(vec!["slash".into(), "set".into(), "-w".into(), bool_arg(value)?.to_string()]).map(|_| None),
+        "slash-warning" => asus::apply(vec!["slash".into(), "-w".into(), bool_arg(value)?.to_string()]).map(|_| None),
         "xgm" => {
             let on = if bool_arg(value)? { "1" } else { "0" };
             asus::apply(args(&["xgmled", "set", on])).map(|_| None)

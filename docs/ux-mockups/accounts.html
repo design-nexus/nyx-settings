@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Accounts — Settings mockup</title>
+  <link rel="stylesheet" href="css/mock.css" />
+  <style>.main,.page-head{--section:#7aa2f7}</style>
+</head>
+<body data-boot="accounts">
+  <div class="app">
+    <div class="header">
+      <div class="brand"><span class="brand-mark"></span><span class="brand-name">Settings</span></div>
+      <div class="search"><span class="search-ico" aria-hidden="true"></span><input readonly placeholder="Search all settings (Ctrl+F)" /></div>
+      <div class="header-actions"><span class="win-dots"><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><nav class="sidebar-nav" data-nav></nav></aside>
+      <main class="main">
+
+        <header class="page-head">
+          <div class="kicker">Accounts</div>
+          <div class="page-head-row">
+            <h1 class="page-title" data-page-title>You</h1>
+            <button type="button" class="open-config">Open config</button>
+          </div>
+          <p class="page-about" data-page-about>You, online accounts, VPN accounts, and people on this computer.</p>
+          <div class="tabs" data-tabs="#panels">
+            <button type="button" class="tab active" data-tab="you" data-title="You" data-about="You, online accounts, VPN accounts, and people on this computer.">You</button>
+            <button type="button" class="tab" data-tab="online" data-title="Online" data-about="Google, Microsoft, Nextcloud, and more.">Online</button>
+            <button type="button" class="tab" data-tab="vpn" data-title="VPN" data-about="Add and manage VPN accounts.">VPN</button>
+            <button type="button" class="tab" data-tab="users" data-title="Users" data-about="People on this computer.">Users</button>
+          </div>
+        </header>
+        <div class="page-body" id="panels">
+          <div class="panel split" data-panel="you">
+            <div class="controls">
+              <div class="hero">
+                <div class="logo" style="border-radius:50%"></div>
+                <div style="flex:1;min-width:0">
+                  <div class="host" style="color:var(--text)">Ken</div>
+                  <div class="model">ken · Administrator</div>
+                </div>
+              </div>
+              <div class="card">
+                <div class="row nav" onclick="location.href='security.html'">
+                  <div class="row-main"><div class="row-title">Sign-in &amp; Security</div><div class="row-desc">Face, fingerprint, keys</div></div>
+                  <span class="chev">›</span>
+                </div>
+                <div class="row">
+                  <div class="row-main"><div class="row-title">Password</div></div>
+                  <button type="button" class="btn"><span class="btn-ico change" aria-hidden="true"></span> Change</button>
+                </div>
+                <div class="row">
+                  <div class="row-main"><div class="row-title">Picture</div></div>
+                  <button type="button" class="btn"><span class="btn-ico choose" aria-hidden="true"></span> Choose</button>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Quick links</div>
+                <div class="card">
+                  <div class="row nav"><div class="row-main"><div class="row-title">Mail &amp; calendar accounts</div><div class="row-desc">Online accounts</div></div><span class="chev">›</span></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">Cloud files</div><div class="row-desc">Online accounts</div></div><span class="chev">›</span></div>
+                  <div class="row nav" onclick="location.hash='vpn'"><div class="row-main"><div class="row-title">VPN accounts</div><div class="row-desc">On the VPN tab</div></div><span class="chev">›</span></div>
+                </div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">You</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="rich-hero">
+                    <div class="avatar"></div>
+                    <div class="big">Ken</div>
+                    <div class="sub">Signed in on this computer</div>
+                  </div>
+                  <div class="rich-metric-row">
+                    <div class="rich-metric"><div class="n">2</div><div class="l">Online</div></div>
+                    <div class="rich-metric"><div class="n">Off</div><div class="l">VPN</div></div>
+                    <div class="rich-metric"><div class="n">Admin</div><div class="l">Role</div></div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Google</div><div class="row-desc">Mail, Calendar, Drive</div></div></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Nextcloud</div><div class="row-desc">Files, Notes</div></div></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="panel split" data-panel="online" hidden>
+            <div class="controls">
+              <div class="group-title">Connected</div>
+              <div class="device-list">
+                <div class="device-card on" style="cursor:default">
+                  <span class="dc-glyph" style="background:linear-gradient(145deg,#4285f4,#34a853);color:#fff;box-shadow:none">G</span>
+                  <span class="dc-main"><span class="dc-title">Google</span><span class="dc-desc">Mail, Calendar, Drive</span></span>
+                  <button type="button" class="btn"><span class="btn-ico manage" aria-hidden="true"></span> Manage</button>
+                </div>
+                <div class="device-card on" style="cursor:default">
+                  <span class="dc-glyph" style="color:#0082c9">Nc</span>
+                  <span class="dc-main"><span class="dc-title">Nextcloud</span><span class="dc-desc">Files, Notes</span></span>
+                  <button type="button" class="btn"><span class="btn-ico manage" aria-hidden="true"></span> Manage</button>
+                </div>
+              </div>
+              <div class="group-title" style="margin-top:14px">Add an account</div>
+              <div class="choice-grid cols-2">
+                <button type="button" class="choice-card"><span class="cc-icon" style="--tc:#00a4ef">Ms</span><span class="cc-name">Microsoft</span><span class="cc-about">Mail &amp; OneDrive</span></button>
+                <button type="button" class="choice-card"><span class="cc-icon" style="--tc:#a2aaad">Ap</span><span class="cc-name">Apple</span><span class="cc-about">iCloud</span></button>
+                <button type="button" class="choice-card"><span class="cc-icon" style="--tc:#eeb43f">Em</span><span class="cc-name">Email</span><span class="cc-about">IMAP / SMTP</span></button>
+                <button type="button" class="choice-card"><span class="cc-icon" style="--tc:#9ea2bf">+</span><span class="cc-name">Other</span><span class="cc-about">Browse providers</span></button>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">What they unlock</span></div>
+              <div class="preview-stage">
+                <div class="teach-preview">
+                  <div class="consequence">Connected accounts sync mail, calendar, and files.</div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Google</div><div class="row-desc">Mail, Calendar, Drive</div></div><span class="row-desc">Connected</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Nextcloud</div><div class="row-desc">Files, Notes</div></div><span class="row-desc">Connected</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="panel split" data-panel="vpn" hidden>
+            <div class="controls">
+              <div class="group-title">Providers</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Mullvad</div><div class="row-desc">Account · Not signed in</div></div><button type="button" class="btn"><span class="btn-ico link" aria-hidden="true"></span> Sign in</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Proton VPN</div><div class="row-desc">Account · Not signed in</div></div><button type="button" class="btn"><span class="btn-ico link" aria-hidden="true"></span> Sign in</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Add a VPN account</div><div class="row-desc">Provider login or credentials</div></div><button type="button" class="btn accent"><span class="btn-ico plus" aria-hidden="true"></span> Add</button></div>
+              </div>
+              <div class="group-title">Imported profiles</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Work · WireGuard</div><div class="row-desc">office.conf · Ready</div></div><button type="button" class="btn"><span class="btn-ico edit" aria-hidden="true"></span> Edit</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Home · OpenVPN</div><div class="row-desc">home.ovpn · Ready</div></div><button type="button" class="btn"><span class="btn-ico edit" aria-hidden="true"></span> Edit</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Import a profile</div><div class="row-desc">.conf or .ovpn</div></div><button type="button" class="btn"><span class="btn-ico install" aria-hidden="true"></span> Import</button></div>
+              </div>
+              <div class="card">
+                <div class="row nav" onclick="location.href='network.html#vpn'"><div class="row-main"><div class="row-title">VPN settings</div><div class="row-desc">Connect, Tailscale, Tor, kill switch</div></div><span class="chev">›</span></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Accounts</span></div>
+              <div class="preview-stage">
+                <div class="teach-preview">
+                  <div class="consequence">Add provider accounts and profiles here. Connect and tunnels live under Network → VPN.</div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Mullvad</div></div><span class="row-desc">Not signed in</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Work · WireGuard</div><div class="row-desc">office.conf</div></div><span class="row-desc">Ready</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="panel split" data-panel="users" hidden>
+            <div class="controls">
+              <div class="group-title">People</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Ken</div><div class="row-desc">Administrator</div></div><button type="button" class="btn"><span class="btn-ico edit" aria-hidden="true"></span> Edit</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Guest</div><div class="row-desc">Standard</div></div><button type="button" class="btn"><span class="btn-ico edit" aria-hidden="true"></span> Edit</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Add someone</div></div><button type="button" class="btn accent"><span class="btn-ico plus" aria-hidden="true"></span> Add</button></div>
+              </div>
+              <div class="group-title">This person</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Administrator</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row nav"><div class="row-main"><div class="row-title">Groups</div></div><span class="chev">›</span></div>
+                <div class="row nav"><div class="row-main"><div class="row-title">SSH keys</div></div><span class="chev">›</span></div>
+                <div class="row nav" onclick="location.href='security.html'"><div class="row-main"><div class="row-title">Sign-in &amp; Security</div></div><span class="chev">›</span></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">This computer</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="consequence" style="text-align:center;font-weight:600">2 people · Ken is signed in</div>
+                  <div class="rich-metric-row">
+                    <div class="rich-metric"><div class="avatar" style="width:56px;height:56px;margin:0 auto 8px;box-shadow:none"></div><div class="n" style="font-size:14px">Ken</div><div class="l">Admin · Active</div></div>
+                    <div class="rich-metric"><div class="avatar" style="width:56px;height:56px;margin:0 auto 8px;opacity:.45;box-shadow:none"></div><div class="n" style="font-size:14px">Guest</div><div class="l">Standard</div></div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Ken</div><div class="row-desc">Administrator · password + fingerprint</div></div><span class="chip active">You</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Guest</div><div class="row-desc">Standard · no admin</div></div><span class="row-desc">Ready</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Auto-login</div></div><span class="row-desc">Off</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </div>
+  <script src="js/shell.js"></script>
+</body>
+</html>

@@ -5,6 +5,7 @@
 
 mod asus;
 mod cmd;
+mod keys;
 mod lighting;
 mod machine;
 mod paths;
@@ -50,7 +51,9 @@ fn run(args: &[String]) -> Result<Option<Value>> {
             p => bail!("no page called {p}"),
         },
         "theme-changed" => asus::sync_after_theme().map(|_| None),
-        _ => bail!("usage: settings-asus pages | describe PAGE | set PAGE KEY VALUE | theme-changed"),
+        "trigger" => keys::trigger(arg(1)).map(|_| None),
+        "sync-hypr" => keys::sync_hypr(true).map(|_| None),
+        _ => bail!("usage: settings-asus pages | describe PAGE | set PAGE KEY VALUE | theme-changed | trigger KEY | sync-hypr"),
     }
 }
 

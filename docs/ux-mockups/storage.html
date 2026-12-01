@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Storage &amp; Backup — Settings mockup</title>
+  <link rel="stylesheet" href="css/mock.css" />
+  <style>.main,.page-head{--section:#e0af68}</style>
+</head>
+<body data-boot="storage">
+  <div class="app">
+    <div class="header">
+      <div class="brand"><span class="brand-mark"></span><span class="brand-name">Settings</span></div>
+      <div class="search"><span class="search-ico" aria-hidden="true"></span><input readonly placeholder="Search all settings (Ctrl+F)" /></div>
+      <div class="header-actions"><span class="win-dots"><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><nav class="sidebar-nav" data-nav></nav></aside>
+      <main class="main">
+        <header class="page-head">
+          <div class="kicker">Storage &amp; Backup</div>
+          <div class="page-head-row">
+            <h1 class="page-title" data-page-title>Disks</h1>
+            <button type="button" class="open-config">Open config</button>
+          </div>
+          <p class="page-about" data-page-about>Partition map, health, format, and free space — replaces Disk Manager.</p>
+          <div class="tabs" data-tabs="#panels">
+            <button type="button" class="tab active" data-tab="disks" data-title="Disks" data-about="Partition map, health, format, and free space — replaces Disk Manager.">Disks</button>
+            <button type="button" class="tab" data-tab="mounts" data-title="Mounts" data-about="NAS, NFS, SSH, and startup mounts.">Mounts</button>
+          </div>
+        </header>
+        <div class="page-body" id="panels">
+          <div class="panel split" data-panel="disks">
+            <div class="controls">
+              <div>
+                <div class="group-title">Drives</div>
+                <div class="card">
+                  <div class="row disk-drive on" style="cursor:pointer">
+                    <div class="row-main">
+                      <div class="row-title">System drive <span class="chip" style="margin-left:6px">Built in</span></div>
+                      <div class="row-desc">952.9 GB · NVMe</div>
+                      <div class="storage-bar" style="margin-top:8px;height:5px"><i style="width:8%"></i></div>
+                      <div class="row-desc" style="margin-top:6px">Healthy · 38° · 8% full</div>
+                    </div>
+                  </div>
+                  <div class="row disk-drive" style="cursor:pointer">
+                    <div class="row-main">
+                      <div class="row-title">Backup <span class="chip" style="margin-left:6px">Removable</span></div>
+                      <div class="row-desc">1 TB · USB · Not mounted</div>
+                      <div class="row-desc" style="margin-top:6px">Health not reported</div>
+                    </div>
+                    <button type="button" class="btn"><span class="btn-ico eject" aria-hidden="true"></span> Eject</button>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="group-title">Space</div>
+                <div class="card">
+                  <div class="space-row">
+                    <div class="row-main"><div class="row-title">/</div><div class="row-desc">ext4</div></div>
+                    <div class="storage-bar"><i style="width:8%"></i></div>
+                    <div class="space-meta">881 GB free</div>
+                  </div>
+                  <div class="space-row">
+                    <div class="row-main"><div class="row-title">/boot</div><div class="row-desc">vfat</div></div>
+                    <div class="storage-bar"><i style="width:28%;background:#e0af68"></i></div>
+                    <div class="space-meta">755 MB free</div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="group-title">Biggest folders in your home</div>
+                <div class="card">
+                  <div class="space-row">
+                    <div class="row-main"><div class="row-title">Projects</div></div>
+                    <div class="storage-bar"><i style="width:42%"></i></div>
+                    <div class="space-meta">18.2 GB</div>
+                  </div>
+                  <div class="space-row">
+                    <div class="row-main"><div class="row-title">Downloads</div></div>
+                    <div class="storage-bar"><i style="width:22%"></i></div>
+                    <div class="space-meta">9.4 GB</div>
+                  </div>
+                  <div class="space-row">
+                    <div class="row-main"><div class="row-title">.cache</div></div>
+                    <div class="storage-bar"><i style="width:12%"></i></div>
+                    <div class="space-meta">4.1 GB</div>
+                  </div>
+                  <div class="row"><div class="row-main"><div class="row-title">Open in Files</div></div><button type="button" class="btn"><span class="btn-ico open" aria-hidden="true"></span> Open</button></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="group-title">Clean up</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Old system generations</div><div class="row-desc">3 kept · free space after</div></div><button type="button" class="btn"><span class="btn-ico check" aria-hidden="true"></span> Review</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Unused packages</div></div><button type="button" class="btn"><span class="btn-ico trash" aria-hidden="true"></span> Clean</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Old system logs</div><div class="row-desc">Journal</div></div><button type="button" class="btn"><span class="btn-ico trash" aria-hidden="true"></span> Clean</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Trash</div></div><button type="button" class="btn"><span class="btn-ico trash" aria-hidden="true"></span> Empty</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Thumbnail cache</div></div><button type="button" class="btn"><span class="btn-ico trash" aria-hidden="true"></span> Clean</button></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">Boot snapshots</div><div class="row-desc">On System → Boot</div></div><span class="chev">›</span></div>
+                </div>
+              </div>
+                          </div>
+
+            <aside class="preview">
+              <div class="preview-top">
+                <span class="preview-label">System drive</span>
+                <button type="button" class="btn flat">Healthy · 38°</button>
+                <button type="button" class="btn flat" title="Drive">⋮</button>
+              </div>
+              <div class="preview-stage" style="height:auto;min-height:520px;display:block">
+                <div class="disk-preview">
+                  <div class="disk-preview-head">
+                    <div class="text">
+                      <div class="title">System drive</div>
+                      <div class="line">Samsung 990 PRO · 952.9 GB · NVMe · GPT · /dev/nvme0n1</div>
+                    </div>
+                  </div>
+
+                  <div class="disk-map" role="img" aria-label="Partition map">
+                    <div class="disk-seg" style="--fs:#e0af68;flex:0.04" title="ESP">
+                      <div class="seg-label"><strong>Boot</strong><span>1.0 GB</span></div>
+                    </div>
+                    <div class="disk-seg on" style="--fs:#4d9fff;flex:0.82" title="root">
+                      <div class="seg-label"><strong>System</strong><span>880 GB · /</span></div>
+                    </div>
+                    <div class="disk-seg" style="--fs:#6a7080;flex:0.06" title="swap">
+                      <div class="seg-label"><strong>Swap</strong><span>64 GB</span></div>
+                    </div>
+                    <div class="disk-seg free" style="flex:0.08" title="free">
+                      <div class="seg-label"><strong>Free</strong><span>~8 GB</span></div>
+                    </div>
+                  </div>
+
+                  <div class="disk-key">
+                    <span><i style="background:#e0af68"></i>FAT</span>
+                    <span><i style="background:#4d9fff"></i>ext4</span>
+                    <span><i style="background:#6a7080"></i>Swap</span>
+                    <span><i class="free-swatch"></i>Free</span>
+                    <span style="margin-left:auto">Click a part to manage it</span>
+                  </div>
+
+                  <div class="part-panel">
+                    <div class="part-head">
+                      <div class="part-swatch" style="--fs:#4d9fff;background:#4d9fff"></div>
+                      <div class="row-main">
+                        <div class="row-title">System</div>
+                        <div class="row-desc">ext4 · 880 GB</div>
+                      </div>
+                    </div>
+                    <div class="warn-banner">System partition · mounted at / · changing it can leave the computer unable to start</div>
+                    <div class="space-row" style="border-bottom:1px solid var(--line)">
+                      <div class="row-main"><div class="row-desc">71.7 GB used of 880 GB · 881.2 GB free on volume</div></div>
+                      <div class="storage-bar" style="max-width:160px"><i style="width:8%"></i></div>
+                    </div>
+                    <div class="part-facts">
+                      <div><div class="k">Device</div><div class="v">/dev/nvme0n1p2</div></div>
+                      <div><div class="k">Mounted at</div><div class="v">/</div></div>
+                      <div><div class="k">UUID</div><div class="v">a1b2…c9d0</div></div>
+                      <div><div class="k">At startup</div><div class="v">Yes · fstab</div></div>
+                    </div>
+                    <div class="part-actions">
+                      <button type="button" class="btn accent"><span class="btn-ico open" aria-hidden="true"></span> Open</button>
+                      <button type="button" class="btn"><span class="btn-ico edit" aria-hidden="true"></span> Resize</button>
+                      <button type="button" class="btn flat" title="More"><span class="btn-ico manage" aria-hidden="true"></span> More</button>
+                      <button type="button" class="btn danger"><span class="btn-ico delete" aria-hidden="true"></span> Delete</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="preview-caption">Partition map for this disk.</p>
+            </aside>
+          </div>
+
+          <div class="panel split" data-panel="mounts" hidden>
+            <div class="controls">
+              <div>
+                <div class="group-title">Your mounts</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">NAS · media</div><div class="row-desc">smb://nas/media · Mounted</div></div><button type="button" class="btn"><span class="btn-ico edit" aria-hidden="true"></span> Edit</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">lab · home</div><div class="row-desc">ssh://lab/home/ken · At login</div></div><button type="button" class="btn"><span class="btn-ico edit" aria-hidden="true"></span> Edit</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Add a mount</div></div><button type="button" class="btn accent"><span class="btn-ico plus" aria-hidden="true"></span> Add</button></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Kinds</div>
+                <div class="card">
+                  <div class="row nav"><div class="row-main"><div class="row-title">Local disk</div><div class="row-desc">Partition or whole drive</div></div><span class="chev">›</span></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">NAS / Windows share</div><div class="row-desc">SMB / CIFS</div></div><span class="chev">›</span></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">NFS share</div></div><span class="chev">›</span></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">SSH folder</div></div><span class="chev">›</span></div>
+                </div>
+              </div>
+              <div class="card">
+                <div class="row nav"><div class="row-main"><div class="row-title">The system’s own</div><div class="row-desc">Root, boot, and other fstab lines</div></div><span class="chev">›</span></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Mounts</span></div>
+              <div class="preview-stage"><div class="teach-preview">
+                <div class="consequence">Mounted folders show here when they’re connected.</div>
+                <div class="rich-card">
+                  <div class="row"><div class="row-main"><div class="row-title">NAS · media</div><div class="row-desc">smb://nas/media</div></div><span class="row-desc">Mounted</span></div>
+                  <div class="row"><div class="row-main"><div class="row-title">lab · home</div><div class="row-desc">ssh://lab/home/ken</div></div><span class="row-desc">At login</span></div>
+                </div>
+              </div></div></div>
+            </aside>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="js/shell.js"></script>
+  <script>
+    document.querySelectorAll(".disk-seg:not(.free)").forEach(function (seg) {
+      seg.addEventListener("click", function () {
+        document.querySelectorAll(".disk-seg").forEach(function (s) { s.classList.remove("on"); });
+        seg.classList.add("on");
+      });
+    });
+  </script>
+</body>
+</html>

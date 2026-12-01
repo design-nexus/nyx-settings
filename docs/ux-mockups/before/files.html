@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Files — current UI mockup</title>
+  <link rel="stylesheet" href="../css/mock.css" />
+  <link rel="stylesheet" href="../css/apps.css" />
+  <style>
+    body { --section: #eeb43f; }
+    .brand-mark { background: linear-gradient(145deg, #f0c45a, #c98a20); }
+  </style>
+</head>
+<body class="app-current" data-app="files">
+  <div class="app">
+    <div class="header">
+      <div class="hdr-cluster">
+        <div class="brand"><span class="brand-mark"></span><span class="brand-name">Files</span></div>
+        <div class="hdr-cluster nav">
+          <button type="button" class="btn flat" title="Back" aria-label="Back">‹</button>
+          <button type="button" class="btn flat" title="Forward" aria-label="Forward">›</button>
+          <button type="button" class="btn flat" title="Enclosing folder" aria-label="Up">↑</button>
+        </div>
+        <div class="hdr-path" title="Type a path (Ctrl+L)"><span>~</span><span class="sep">/</span><span>Projects</span><span class="sep">/</span><b>nyx-settings</b></div>
+      </div>
+      <div class="search"><span class="search-ico" aria-hidden="true"></span><input readonly placeholder="Search Home and drives" /><span class="hdr-hint">Ctrl K</span></div>
+      <div class="header-actions">
+        <div class="seg-view" role="radiogroup" aria-label="View">
+          <button type="button">List</button>
+          <button type="button">Icons</button>
+          <button type="button" class="active">Columns</button>
+        </div>
+        <button type="button" class="btn"><span class="btn-ico plus" aria-hidden="true"></span> New</button>
+        <button type="button" class="btn flat" title="Appearance" aria-label="Appearance">Aa</button>
+        <button type="button" class="btn flat" title="Settings" aria-label="Settings">⚙</button>
+        <nav class="app-switch" aria-label="Apps"><a href="files.html" class="on">Files</a><a href="mail.html">Mail</a></nav>
+        <span class="win-dots"><i></i><i></i><i></i></span>
+      </div>
+    </div>
+    <div class="body app-shell">
+      <aside class="app-rail" aria-label="Places">
+        <button type="button" class="rail-item"><span class="rail-ico home" aria-hidden="true"></span>Overview</button>
+        <button type="button" class="rail-item"><span class="rail-ico recent" aria-hidden="true"></span>Recent<span class="count">12</span></button>
+        <button type="button" class="rail-item"><span class="rail-ico star" aria-hidden="true"></span>Favorites</button>
+        <div class="rail-label">Folders</div>
+        <button type="button" class="rail-item"><span class="rail-ico home" aria-hidden="true"></span>Home</button>
+        <button type="button" class="rail-item"><span class="rail-ico folder" aria-hidden="true"></span>Desktop</button>
+        <button type="button" class="rail-item"><span class="rail-ico folder" aria-hidden="true"></span>Documents</button>
+        <button type="button" class="rail-item"><span class="rail-ico down" aria-hidden="true"></span>Downloads<span class="count">3</span></button>
+        <button type="button" class="rail-item"><span class="rail-ico folder" aria-hidden="true"></span>Music</button>
+        <button type="button" class="rail-item"><span class="rail-ico folder" aria-hidden="true"></span>Pictures</button>
+        <button type="button" class="rail-item"><span class="rail-ico folder" aria-hidden="true"></span>Videos</button>
+        <div class="rail-label">Pinned</div>
+        <button type="button" class="rail-item on"><span class="rail-ico folder" aria-hidden="true"></span>nyx-settings</button>
+        <button type="button" class="rail-item"><span class="rail-ico folder" aria-hidden="true"></span>nyx-files</button>
+        <div class="rail-label">Storage</div>
+        <button type="button" class="rail-item"><span class="rail-ico drive" aria-hidden="true"></span>System</button>
+        <button type="button" class="rail-item"><span class="rail-ico folder" aria-hidden="true"></span>Nextcloud</button>
+        <button type="button" class="rail-item"><span class="rail-ico net" aria-hidden="true"></span>Network</button>
+        <button type="button" class="rail-item"><span class="rail-ico trash" aria-hidden="true"></span>Trash</button>
+        <div class="rail-foot"><strong>F1</strong> Shortcuts</div>
+      </aside>
+      <div class="app-main">
+        <div class="tab-row">
+          <button type="button" class="ftab on">nyx-settings</button>
+          <button type="button" class="ftab">Downloads</button>
+          <button type="button" class="ftab-add" aria-label="New tab">+</button>
+        </div>
+        <div class="files-work">
+          <div class="files-cols" aria-label="Columns view">
+            <div class="fcol">
+              <button type="button" class="fcol-row"><span class="fi"></span><span>docs</span><span class="sz"></span><span class="chev">›</span></button>
+              <button type="button" class="fcol-row on"><span class="fi"></span><span>ux-mockups</span><span class="sz"></span><span class="chev">›</span></button>
+              <button type="button" class="fcol-row"><span class="fi"></span><span>apps</span><span class="sz"></span><span class="chev">›</span></button>
+              <button type="button" class="fcol-row"><span class="fi file"></span><span>README.md</span><span class="sz">4 KB</span><span></span></button>
+              <button type="button" class="fcol-row"><span class="fi file"></span><span>Cargo.toml</span><span class="sz">1 KB</span><span></span></button>
+            </div>
+            <div class="fcol">
+              <button type="button" class="fcol-row"><span class="fi"></span><span>before</span><span class="sz"></span><span class="chev">›</span></button>
+              <button type="button" class="fcol-row"><span class="fi"></span><span>css</span><span class="sz"></span><span class="chev">›</span></button>
+              <button type="button" class="fcol-row"><span class="fi"></span><span>js</span><span class="sz"></span><span class="chev">›</span></button>
+              <button type="button" class="fcol-row on"><span class="fi file"></span><span>files.html</span><span class="sz">8 KB</span><span></span></button>
+              <button type="button" class="fcol-row"><span class="fi file"></span><span>mail.html</span><span class="sz">9 KB</span><span></span></button>
+              <button type="button" class="fcol-row"><span class="fi file"></span><span>home.html</span><span class="sz">7 KB</span><span></span></button>
+            </div>
+            <div class="fcol">
+              <button type="button" class="fcol-row on"><span class="fi file"></span><span>files.html</span><span class="sz">8 KB</span><span></span></button>
+              <button type="button" class="fcol-row"><span class="fi file"></span><span>Design-3.0.pdf</span><span class="sz">2 MB</span><span></span></button>
+            </div>
+          </div>
+          <aside class="files-preview">
+            <div class="pv-top">
+              <div class="pv-mark">Html</div>
+              <div>
+                <div class="pv-title">files.html</div>
+                <div class="pv-meta">8.1 KB · text/html · Modified just now</div>
+              </div>
+            </div>
+            <div class="pv-body"><span class="cm">&lt;!-- Files · current --&gt;</span>
+<span class="kw">&lt;header&gt;</span> PathBar · List | Icons | Columns · New <span class="kw">&lt;/header&gt;</span>
+Sidebar: Overview · Recent · Favorites
+Folders · Pinned · Storage
+Preview drawer · Space to toggle</div>
+          </aside>
+        </div>
+        <div class="shortcut-footer">
+          <span><kbd>Tab</kbd> Navigate</span>
+          <span><kbd>Enter</kbd> Open</span>
+          <span><kbd>Space</kbd> Preview</span>
+          <span><kbd>Ctrl+F</kbd> Filter</span>
+          <span><kbd>Del</kbd> Trash</span>
+          <span><kbd>F1</kbd> Shortcuts</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../js/shell.js"></script>
+  <script>
+    document.querySelectorAll(".seg-view button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        document.querySelectorAll(".seg-view button").forEach(function (x) { x.classList.remove("active"); });
+        b.classList.add("active");
+      });
+    });
+    document.querySelectorAll(".app-rail .rail-item").forEach(function (b) {
+      b.addEventListener("click", function () {
+        document.querySelectorAll(".app-rail .rail-item").forEach(function (x) { x.classList.remove("on"); });
+        b.classList.add("on");
+      });
+    });
+  </script>
+</body>
+</html>

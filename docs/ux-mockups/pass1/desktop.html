@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Desktop — Settings mockup</title>
+  <link rel="stylesheet" href="css/mock.css" />
+  <style>.main,.page-head{--section:#f7768e}</style>
+</head>
+<body data-boot="desktop">
+  <div class="app">
+    <div class="header">
+      <div class="brand"><span class="brand-mark"></span><span class="brand-name">Settings</span></div>
+      <div class="search"><span class="search-ico" aria-hidden="true"></span><input readonly placeholder="Search all settings (Ctrl+F)" /></div>
+      <div class="header-actions"><span class="win-dots"><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="body">
+      <aside class="sidebar">
+        <nav class="sidebar-nav" data-nav></nav>
+        
+      </aside>
+      <main class="main">
+        <header class="page-head">
+          <div class="kicker">Desktop</div>
+          <div class="page-head-row">
+            <h1 class="page-title" data-page-title>Bar</h1>
+            <button type="button" class="open-config">Open config</button>
+          </div>
+          <p class="page-about" data-page-about>Size, icons, clock, and layout.</p>
+          <div class="tabs" data-tabs="#panels">
+            <button type="button" class="tab active" data-tab="bar" data-title="Bar" data-about="Size, icons, clock, and layout.">Bar</button>
+            <button type="button" class="tab" data-tab="dock" data-title="Dock" data-about="Position, hiding, and previews.">Dock</button>
+            <button type="button" class="tab" data-tab="switcher" data-title="Switcher" data-about="Alt+Tab and Super+Tab.">Switcher</button>
+            <button type="button" class="tab" data-tab="cc" data-title="Control Center" data-about="Quick settings layout.">Control Center</button>
+            <button type="button" class="tab" data-tab="notifications" data-title="Notifications" data-about="Pop-ups, Do not disturb, apps.">Notifications</button>
+            <button type="button" class="tab" data-tab="windows" data-title="Windows" data-about="Tiling, workspaces, and profiles.">Windows</button>
+            <button type="button" class="tab" data-tab="startup" data-title="Startup" data-about="Apps at login and window rules.">Startup</button>
+            <button type="button" class="tab" data-tab="capture" data-title="Capture" data-about="Screenshots and recording.">Capture</button>
+          </div>
+        </header>
+
+        <div class="page-body" id="panels">
+          <!-- BAR -->
+          <div class="panel split" data-panel="bar">
+            <div class="controls" data-main>
+              <div>
+                <div class="group-title">Bar</div>
+                <div class="card">
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">Size</div></div>
+                    <div class="seg">
+                      <button type="button">28</button>
+                      <button type="button" class="active">32</button>
+                      <button type="button">36</button>
+                      <button type="button">40</button>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="row-main">
+                      <div class="row-title">Status icons in one pill</div>
+                    </div>
+                    <button type="button" class="toggle on" aria-label="Status pill"></button>
+                  </div>
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">Edge</div></div>
+                    <div class="seg">
+                      <button type="button" class="active">Top</button>
+                      <button type="button">Bottom</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="group-title">Clock</div>
+                <div class="card">
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">Date</div></div>
+                    <select class="select"><option>Wed Nov 18</option><option>Hidden</option></select>
+                  </div>
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">Time</div></div>
+                    <div class="seg">
+                      <button type="button" class="active">Auto</button>
+                      <button type="button">12 h</button>
+                      <button type="button">24 h</button>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">Seconds</div></div>
+                    <button type="button" class="toggle" aria-label="Seconds"></button>
+                  </div>
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">A click opens</div></div>
+                    <select class="select"><option>Month and agenda</option><option>Clock only</option></select>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="group-title">Workspaces</div>
+                <div class="card">
+                  <div class="ws-styles">
+                    <button type="button" class="ws-style active"><div class="mark"><i class="on"></i><i></i><i></i></div>Pills</button>
+                    <button type="button" class="ws-style"><div class="mark">1 2 3</div>Numbers</button>
+                    <button type="button" class="ws-style"><div class="mark"><i></i><i class="on"></i><i></i></div>App icons</button>
+                    <button type="button" class="ws-style"><div class="mark"><i></i><i class="on"></i><i></i></div>Dots</button>
+                    <button type="button" class="ws-style"><div class="mark" style="border-bottom:2px solid var(--accent);width:60%;margin:0 auto 6px"></div>Underline</button>
+                  </div>
+                  <div class="row nav" data-open="arrangement">
+                    <div class="row-main">
+                      <div class="row-title">Arrangement</div>
+                      <div class="row-desc">What sits where · 13 items</div>
+                    </div>
+                    <span class="chev">›</span>
+                  </div>
+                  <div class="row nav" data-open="plugins">
+                    <div class="row-main">
+                      <div class="row-title">Plugins</div>
+                      <div class="row-desc">Install and arrange modules</div>
+                    </div>
+                    <span class="chev">›</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="subpanel" data-sub="arrangement">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">Arrangement</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Workspaces</div></div><span class="chip">Left</span></div>
+                <div class="row"><div class="row-main"><div class="row-title">Clock</div></div><span class="chip">Center</span></div>
+                <div class="row"><div class="row-main"><div class="row-title">Status</div></div><span class="chip">Right</span></div>
+                <div class="row"><div class="row-main"><div class="row-title">Reorder</div></div><button type="button" class="btn"><span class="btn-ico edit" aria-hidden="true"></span> Edit</button></div>
+              </div>
+            </div>
+            <div class="subpanel" data-sub="plugins">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">Plugins</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Weather</div><div class="row-desc">Installed</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">AI Hub</div><div class="row-desc">Sessions on the bar</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Get more</div></div><button type="button" class="btn accent"><span class="btn-ico browse" aria-hidden="true"></span> Browse</button></div>
+              </div>
+            </div>
+
+            <aside class="preview">
+              <div class="preview-top">
+                <span class="preview-label">Bar</span>
+                <button type="button" class="btn flat">Reset</button>
+              </div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="bar-mock">
+                    <div class="bar-strip">
+                      <span class="b-mod home-mark" aria-hidden="true"></span>
+                      <span class="b-mod">1 2 3 4</span>
+                      <span class="grow"></span>
+                      <span class="b-mod">AI Hub</span>
+                      <span class="b-mod">72°</span>
+                      <span class="b-mod">9:41</span>
+                    </div>
+                    <div class="bar-cal">
+                      <div class="cal-h">November 2026</div>
+                      <div class="cal-grid">
+                        <i>1</i>
+                        <i>2</i>
+                        <i>3</i>
+                        <i>4</i>
+                        <i>5</i>
+                        <i>6</i>
+                        <i>7</i>
+                        <i>8</i>
+                        <i>9</i>
+                        <i>10</i>
+                        <i>11</i>
+                        <i>12</i>
+                        <i>13</i>
+                        <i>14</i>
+                        <i>15</i>
+                        <i>16</i>
+                        <i>17</i>
+                        <i>18</i>
+                        <i class="today">19</i>
+                        <i>20</i>
+                        <i>21</i>
+                        <i>22</i>
+                        <i>23</i>
+                        <i>24</i>
+                        <i>25</i>
+                        <i>26</i>
+                        <i>27</i>
+                        <i>28</i>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Position</div></div><span class="chip active">Top</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Plugins</div></div><span class="row-desc">Weather · AI Hub</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- DOCK -->
+          <div class="panel split" data-panel="dock" hidden>
+            <div class="controls">
+              <div>
+                <div class="group-title">Dock</div>
+                <div class="card">
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">Position</div></div>
+                    <div class="seg">
+                      <button type="button">Left</button>
+                      <button type="button" class="active">Bottom</button>
+                      <button type="button">Right</button>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">Hide when not in use</div></div>
+                    <button type="button" class="toggle"></button>
+                  </div>
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">Show running apps</div></div>
+                    <button type="button" class="toggle on"></button>
+                  </div>
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">Window previews</div></div>
+                    <button type="button" class="toggle on"></button>
+                  </div>
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">Icon size</div></div>
+                    <div class="slider">
+                      <div class="track"><div class="fill" style="width:55%"></div><div class="thumb" style="left:55%"></div></div>
+                      <span class="val">48</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Pinned</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Files</div></div><button type="button" class="btn"><span class="btn-ico remove" aria-hidden="true"></span> Unpin</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Browser</div></div><button type="button" class="btn"><span class="btn-ico remove" aria-hidden="true"></span> Unpin</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Terminal</div></div><button type="button" class="btn"><span class="btn-ico remove" aria-hidden="true"></span> Unpin</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Pin an app</div></div><button type="button" class="btn accent"><span class="btn-ico plus" aria-hidden="true"></span> Add</button></div>
+                </div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Dock</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="dock-mock">
+                    <div class="dock-screen"></div>
+                    <div class="dock-strip">
+                      <i class="di"></i><i class="di"></i><i class="di on"></i><i class="di"></i><i class="di"></i>
+                    </div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Position</div></div><span class="chip active">Bottom</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Icon size</div></div><span class="row-desc">48</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- SWITCHER -->
+          <div class="panel split" data-panel="switcher" hidden>
+            <div class="controls">
+              <div class="group-title">Switcher</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Show thumbnails</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Include minimized</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Filter by workspace</div></div><button type="button" class="toggle"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">How it looks</div></div>
+                  <div class="seg"><button type="button" class="active">Cards</button><button type="button">List</button></div></div>
+                <div class="row nav"><div class="row-main"><div class="row-title">Keys</div><div class="row-desc">Alt+Tab and Super+Tab</div></div><span class="chev">›</span></div>
+                <div class="row nav"><div class="row-main"><div class="row-title">Touchpad gesture</div></div><span class="chev">›</span></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Alt+Tab</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div style="display:flex;gap:10px;justify-content:center;padding:28px 8px 8px">
+                    <div style="width:110px;height:78px;border-radius:10px;background:#1c2230;box-shadow:0 0 0 2px var(--accent),0 12px 30px rgba(0,0,0,.4)"></div>
+                    <div style="width:110px;height:78px;border-radius:10px;background:#1c2230;opacity:.7"></div>
+                    <div style="width:110px;height:78px;border-radius:10px;background:#1c2230;opacity:.45"></div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Thumbnails</div></div><span class="chip active">On</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Keys</div></div><span class="row-desc">Alt+Tab · Super+Tab</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- CONTROL CENTER -->
+          <div class="panel split" data-panel="cc" hidden>
+            <div class="controls">
+              <div class="group-title">Tiles</div>
+              <p class="group-note">What shows in Control Center</p>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Wi-Fi</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Bluetooth</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Night Light</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Do not disturb</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Brightness</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Arrange tiles</div></div><button type="button" class="btn"><span class="btn-ico edit" aria-hidden="true"></span> Edit</button></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Control Center</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:320px;margin:12px auto">
+                    <div class="rich-metric"><div class="n" style="font-size:14px">Wi-Fi</div><div class="l">On</div></div>
+                    <div class="rich-metric"><div class="n" style="font-size:14px">Bluetooth</div><div class="l">On</div></div>
+                    <div class="rich-metric"><div class="n" style="font-size:14px">Night Light</div><div class="l">Off</div></div>
+                    <div class="rich-metric"><div class="n" style="font-size:14px">Focus</div><div class="l">Off</div></div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Brightness</div></div>
+                      <div class="slider" style="min-width:120px"><div class="track"><div class="fill" style="width:68%"></div><div class="thumb" style="left:68%"></div></div></div></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Volume</div></div>
+                      <div class="slider" style="min-width:120px"><div class="track"><div class="fill" style="width:50%"></div><div class="thumb" style="left:50%"></div></div></div></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- NOTIFICATIONS -->
+          <div class="panel split" data-panel="notifications" hidden>
+            <div class="controls">
+              <div class="group-title">Notifications</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Show pop-ups</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Do not disturb</div></div><button type="button" class="toggle"></button></div>
+                <div class="row">
+                  <div class="row-main"><div class="row-title">Schedule</div><div class="row-desc">Off until you set times</div></div>
+                  <button type="button" class="btn"><span class="btn-ico check" aria-hidden="true"></span> Set</button>
+                </div>
+                <div class="row nav"><div class="row-main"><div class="row-title">Apps</div><div class="row-desc">Per-app alerts</div></div><span class="chev">›</span></div>
+                <div class="row nav"><div class="row-main"><div class="row-title">Notification Center</div><div class="row-desc">History and clear</div></div><span class="chev">›</span></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Notifications</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="notif-stack">
+                    <div class="notif-card"><div class="nt">Mail</div><div class="nb">3 new messages</div></div>
+                    <div class="notif-card"><div class="nt">Agents</div><div class="nb">Session needs approval</div></div>
+                    <div class="notif-card muted"><div class="nt">Updates</div><div class="nb">Firmware ready</div></div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Pop-ups</div></div><span class="chip active">On</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Do not disturb</div></div><span class="chip">Off</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- WINDOWS -->
+          <div class="panel split" data-panel="windows" hidden>
+            <div class="controls">
+              <div>
+                <div class="group-title">Tiling</div>
+                <div class="choice-grid" data-choice style="margin-bottom:10px">
+                  <button type="button" class="choice-card layout on">
+                    <span class="layout-preview dwindle"><i></i><i></i><i></i></span>
+                    <span class="cc-name">Dwindle</span>
+                    <span class="cc-about">Split as you go</span>
+                  </button>
+                  <button type="button" class="choice-card layout">
+                    <span class="layout-preview master"><i></i><i></i><i></i></span>
+                    <span class="cc-name">Master</span>
+                    <span class="cc-about">One large window</span>
+                  </button>
+                  <button type="button" class="choice-card layout">
+                    <span class="layout-preview scrolling"><i></i><i></i><i></i></span>
+                    <span class="cc-name">Scrolling</span>
+                    <span class="cc-about">Side by side</span>
+                  </button>
+                </div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Focus follows mouse</div></div><button type="button" class="toggle"></button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Gaps</div></div>
+                    <div class="slider"><div class="track"><div class="fill" style="width:30%"></div><div class="thumb" style="left:30%"></div></div><span class="val">8 px</span></div></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Window controls</div><div class="row-desc">Close, maximize</div></div><button type="button" class="btn"><span class="btn-ico edit" aria-hidden="true"></span> Edit</button></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">Scratchpad and habits</div></div><span class="chev">›</span></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Workspaces</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Number of workspaces</div></div>
+                    <select class="select"><option>10</option><option>5</option><option>8</option></select></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Back-and-forth</div></div><button type="button" class="toggle on"></button></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">Workspace rules</div><div class="row-desc">Screens and special workspaces</div></div><span class="chev">›</span></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Profiles</div>
+                <p class="group-note">Named sets like Work and Home — each with its own workspace range.</p>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Work</div><div class="row-desc">Workspaces 1–5</div></div><button type="button" class="btn"><span class="btn-ico edit" aria-hidden="true"></span> Edit</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Home</div><div class="row-desc">Workspaces 6–10</div></div><button type="button" class="btn"><span class="btn-ico edit" aria-hidden="true"></span> Edit</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">New profile</div></div><button type="button" class="btn accent"><span class="btn-ico plus" aria-hidden="true"></span> Add</button></div>
+                </div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Windows</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="ws-mock">
+                    <div class="ws-tile on"><span>1</span><div class="ws-wins"><b></b><b></b></div></div>
+                    <div class="ws-tile"><span>2</span><div class="ws-wins"><b></b></div></div>
+                    <div class="ws-tile"><span>3</span></div>
+                    <div class="ws-tile"><span>4</span><div class="ws-wins"><b></b><b></b><b></b></div></div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Layout</div></div><span class="chip active">Dwindle</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Workspaces</div></div><span class="row-desc">10</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Profile</div></div><span class="row-desc">Work</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- STARTUP -->
+          <div class="panel split" data-panel="startup" hidden>
+            <div class="controls">
+              <div>
+                <div class="group-title">At login</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Mail</div></div><button type="button" class="btn"><span class="btn-ico remove" aria-hidden="true"></span> Remove</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Nyx Files</div></div><button type="button" class="btn"><span class="btn-ico remove" aria-hidden="true"></span> Remove</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Start an app</div></div><button type="button" class="btn accent"><span class="btn-ico plus" aria-hidden="true"></span> Add</button></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Window rules</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Picture-in-picture floats</div></div><button type="button" class="btn"><span class="btn-ico edit" aria-hidden="true"></span> Edit</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">New rule</div></div><button type="button" class="btn accent"><span class="btn-ico plus" aria-hidden="true"></span> Add</button></div>
+                </div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">At login</span></div>
+              <div class="preview-stage"><div class="teach-preview">
+                <div class="consequence">These apps start when you sign in.</div>
+                <div class="rich-card">
+                  <div class="row"><div class="row-main"><div class="row-title">Mail</div></div><span class="row-desc">At login</span></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Nyx Files</div></div><span class="row-desc">At login</span></div>
+                </div>
+              </div></div></div>
+            </aside>
+          </div>
+
+          <!-- CAPTURE -->
+          <div class="panel split" data-panel="capture" hidden>
+            <div class="controls">
+              <div>
+                <div class="group-title">Screenshots</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">What to capture</div></div>
+                    <select class="select"><option>Region</option><option>Window</option><option>Full screen</option></select></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Where it goes</div></div>
+                    <select class="select"><option>Copy to the clipboard</option><option>Save to a file</option></select></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Save folder</div><div class="row-desc">Pictures/Screenshots</div></div><button type="button" class="btn"><span class="btn-ico choose" aria-hidden="true"></span> Choose</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Include cursor</div></div><button type="button" class="toggle"></button></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Recording</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">What to record</div></div>
+                    <select class="select"><option>Part of the screen</option><option>Whole screen</option></select></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Include microphone</div></div><button type="button" class="toggle on"></button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Include system audio</div></div><button type="button" class="toggle on"></button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Include cursor</div></div><button type="button" class="toggle"></button></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">More tools</div>
+                <div class="card">
+                  <div class="row nav"><div class="row-main"><div class="row-title">Reminders</div><div class="row-desc">A notification after a while</div></div><span class="chev">›</span></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">Dictation</div><div class="row-desc">Speech to text</div></div><span class="chev">›</span></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">Weather and status</div></div><span class="chev">›</span></div>
+                </div>
+              </div>
+              <div class="group-title">Shortcuts</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Full screen</div></div><span class="chip">Print</span></div>
+                <div class="row"><div class="row-main"><div class="row-title">Region</div></div><span class="chip">Shift+Print</span></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Capture</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div style="margin:18px auto;width:min(320px,90%);aspect-ratio:16/10;border-radius:12px;background:linear-gradient(135deg,#1a2744,#3a1810 60%,#c9a66b);box-shadow:0 0 0 2px rgba(255,255,255,.12),0 16px 40px rgba(0,0,0,.45);position:relative;overflow:hidden">
+                    <div style="position:absolute;inset:18% 22%;border:2px dashed rgba(255,255,255,.55);border-radius:8px"></div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Clipboard</div></div><span class="chip active">On</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Folder</div></div><span class="row-desc">Pictures/Screenshots</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="js/shell.js"></script>
+  <script>document.querySelectorAll(".ws-style").forEach(function (b) {
+    b.addEventListener("click", function () {
+      document.querySelectorAll(".ws-style").forEach(function (x) { x.classList.remove("active"); });
+      b.classList.add("active");
+    });
+  });</script>
+</body>
+</html>

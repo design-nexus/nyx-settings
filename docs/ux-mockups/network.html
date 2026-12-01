@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Network — Settings mockup</title>
+  <link rel="stylesheet" href="css/mock.css" />
+  <style>.main,.page-head{--section:#7dcfff}</style>
+</head>
+<body data-boot="network">
+  <div class="app">
+    <div class="header">
+      <div class="brand"><span class="brand-mark"></span><span class="brand-name">Settings</span></div>
+      <div class="search"><span class="search-ico" aria-hidden="true"></span><input readonly placeholder="Search all settings (Ctrl+F)" /></div>
+      <div class="header-actions"><span class="win-dots"><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><nav class="sidebar-nav" data-nav></nav></aside>
+      <main class="main">
+
+        <header class="page-head">
+          <div class="kicker">Network</div>
+          <div class="page-head-row">
+            <h1 class="page-title" data-page-title>Network</h1>
+            <button type="button" class="open-config">Open config</button>
+          </div>
+          <p class="page-about" data-page-about>Status, DNS, firewall, and tools for this computer.</p>
+          <div class="tabs" data-tabs="#panels">
+            <button type="button" class="tab active" data-tab="network" data-title="Network" data-about="Status, DNS, firewall, and tools for this computer.">Network</button>
+            <button type="button" class="tab" data-tab="wifi" data-title="Wi-Fi" data-about="Join networks and manage saved ones.">Wi-Fi</button>
+            <button type="button" class="tab" data-tab="vpn" data-title="VPN" data-about="Connect, Tailscale, Tor, and tunnel options.">VPN</button>
+            <button type="button" class="tab" data-tab="bluetooth" data-title="Bluetooth" data-about="Pair and connect devices.">Bluetooth</button>
+            <button type="button" class="tab" data-tab="devices" data-title="Connected Devices" data-about="Phones and tablets linked to this computer.">Connected Devices</button>
+            <button type="button" class="tab" data-tab="sharing" data-title="Sharing" data-about="Nearby share and destinations.">Sharing</button>
+          </div>
+        </header>
+        <div class="page-body" id="panels">
+
+          <!-- NETWORK — general -->
+          <div class="panel split" data-panel="network">
+            <div class="controls" data-main>
+              <div>
+                <div class="group-title">Status</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Connection</div><div class="row-desc">Wi‑Fi · Nocturne-5G</div></div><span class="row-desc">Online</span></div>
+                  <div class="row"><div class="row-main"><div class="row-title">IP address</div></div><span class="row-desc">192.168.1.42</span></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Airplane mode</div></div><button type="button" class="toggle"></button></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Connection</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">DNS</div></div><select class="select"><option>Automatic</option><option>Cloudflare</option><option>Custom</option></select></div>
+                  <div class="row"><div class="row-main"><div class="row-title">IPv6</div></div><button type="button" class="toggle on"></button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Proxy</div><div class="row-desc">Off</div></div><select class="select"><option>Off</option><option>Manual</option><option>Auto</option></select></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Firewall</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Firewall</div><div class="row-desc">Default deny inbound</div></div><button type="button" class="toggle on"></button></div>
+                  <div class="row nav" data-open="fw-rules"><div class="row-main"><div class="row-title">Firewall rules</div><div class="row-desc">Allow a port</div></div><span class="chev">›</span></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Tools</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Speed test</div></div><button type="button" class="btn"><span class="btn-ico setup" aria-hidden="true"></span> Run</button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Restart networking</div></div><button type="button" class="btn"><span class="btn-ico restart" aria-hidden="true"></span> Restart</button></div>
+                </div>
+              </div>
+            </div>
+            <div class="subpanel" data-sub="fw-rules">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">Firewall rules</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Allow a port</div></div><button type="button" class="btn accent"><span class="btn-ico plus" aria-hidden="true"></span> Add</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">SSH · 22</div><div class="row-desc">TCP · Incoming</div></div><button type="button" class="btn"><span class="btn-ico edit" aria-hidden="true"></span> Edit</button></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Path</span></div>
+              <div class="preview-stage">
+                <div class="teach-preview">
+                  <div class="consequence">Online through Wi‑Fi. DNS at Cloudflare. Firewall on.</div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Interface</div><div class="row-desc">wlan0</div></div><span class="row-desc">Up</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">DNS</div><div class="row-desc">1.1.1.1</div></div><span class="row-desc">Cloudflare</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Firewall</div><div class="row-desc">Default deny inbound</div></div><span class="row-desc">On</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- WI-FI -->
+          <div class="panel split" data-panel="wifi" hidden>
+            <div class="controls">
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Wi-Fi</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Band preference</div><div class="row-desc">Prefer 5 GHz when both are available</div></div><select class="select"><option>Automatic</option><option>5 GHz</option><option>2.4 GHz</option></select></div>
+              </div>
+              <div>
+                <div class="group-title">Networks</div>
+                <div class="card net-list" data-choice role="listbox" aria-label="Wi-Fi networks">
+                  <div class="net-row on" role="option" aria-selected="true" tabindex="0">
+                    <span class="sig full"><i></i><i></i><i></i><i></i></span>
+                    <span class="nr-main"><span class="nr-title">Nocturne-5G</span><span class="nr-desc">Connected · Secured · Excellent</span></span>
+                    <button type="button" class="btn flat"><span class="btn-ico remove" aria-hidden="true"></span> Forget</button>
+                  </div>
+                  <div class="net-row" role="option" aria-selected="false" tabindex="0">
+                    <span class="sig mid"><i></i><i></i><i></i><i></i></span>
+                    <span class="nr-main"><span class="nr-title">Cafe Guest</span><span class="nr-desc">Saved</span></span>
+                    <button type="button" class="btn accent"><span class="btn-ico join" aria-hidden="true"></span> Join</button>
+                  </div>
+                  <div class="net-row" role="option" aria-selected="false" tabindex="0">
+                    <span class="sig low"><i></i><i></i><i></i><i></i></span>
+                    <span class="nr-main"><span class="nr-title">Neighbor-2.4</span><span class="nr-desc">Open</span></span>
+                    <button type="button" class="btn accent"><span class="btn-ico join" aria-hidden="true"></span> Join</button>
+                  </div>
+                  <div class="net-row" role="option" aria-selected="false" tabindex="0">
+                    <span class="sig"><i></i><i></i><i></i><i></i></span>
+                    <span class="nr-main"><span class="nr-title">Hidden network</span><span class="nr-desc">Join by name</span></span>
+                    <button type="button" class="btn accent"><span class="btn-ico join" aria-hidden="true"></span> Join</button>
+                  </div>
+                </div>
+              </div>
+              <div class="card">
+                <div class="row nav"><div class="row-main"><div class="row-title">Known networks</div><div class="row-desc">2 saved</div></div><span class="chev">›</span></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Your way out</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="consequence" style="text-align:center;font-weight:600">Connected — this is your way out to the internet.</div>
+                  <div class="rich-hero">
+                    <div class="signal"><i></i><i></i><i></i><i></i></div>
+                    <div class="big" style="font-size:22px">Nocturne-5G</div>
+                    <div class="sub">5 GHz · Secured · Excellent</div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">This computer</div><div class="row-desc">Nocturne</div></div></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Gateway</div><div class="row-desc">192.168.1.1</div></div></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Internet</div><div class="row-desc">Reachable</div></div></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- VPN — settings & system tunnels (accounts live under Accounts → VPN) -->
+          <div class="panel split" data-panel="vpn" hidden>
+            <div class="controls">
+              <div class="group-title">Status</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">VPN</div><div class="row-desc">No tunnel connected</div></div><span class="row-desc">Off</span></div>
+                <div class="row"><div class="row-main"><div class="row-title">Default service</div></div><select class="select"><option>None</option><option>Tailscale</option><option>WireGuard</option><option>Tor</option></select></div>
+              </div>
+              <div class="group-title">Services</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Tailscale</div><div class="row-desc">Installed · Disconnected</div></div><button type="button" class="btn"><span class="btn-ico connect" aria-hidden="true"></span> Connect</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Work · WireGuard</div><div class="row-desc">From Accounts · Ready</div></div><button type="button" class="btn"><span class="btn-ico connect" aria-hidden="true"></span> Connect</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Tor</div><div class="row-desc">Onion routing · Off</div></div><button type="button" class="btn"><span class="btn-ico setup" aria-hidden="true"></span> Set up</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Home · OpenVPN</div><div class="row-desc">From Accounts · Ready</div></div><button type="button" class="btn"><span class="btn-ico connect" aria-hidden="true"></span> Connect</button></div>
+              </div>
+              <div class="group-title">Options</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Connect at login</div><div class="row-desc">When a default service is set</div></div><button type="button" class="toggle"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Kill switch</div><div class="row-desc">Block traffic if the tunnel drops</div></div><button type="button" class="toggle"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Tor bridges</div><div class="row-desc">When Tor can’t reach the network</div></div><button type="button" class="btn flat"><span class="btn-ico manage" aria-hidden="true"></span> Configure</button></div>
+              </div>
+              <div class="card">
+                <div class="row nav" onclick="location.href='accounts.html#vpn'"><div class="row-main"><div class="row-title">VPN accounts &amp; imports</div><div class="row-desc">Providers and .conf / .ovpn · Accounts → VPN</div></div><span class="chev">›</span></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Tunnel</span></div>
+              <div class="preview-stage">
+                <div class="teach-preview">
+                  <div class="consequence">No tunnel connected. Connect here; import profiles under Accounts → VPN.</div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Tailscale</div><div class="row-desc">Installed</div></div><span class="row-desc">Disconnected</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Work · WireGuard</div><div class="row-desc">office.conf</div></div><span class="row-desc">Ready</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Tor</div><div class="row-desc">Onion routing</div></div><span class="row-desc">Off</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Kill switch</div></div><span class="row-desc">Off</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- BLUETOOTH -->
+          <div class="panel split" data-panel="bluetooth" hidden>
+            <div class="controls">
+              <div class="card"><div class="row"><div class="row-main"><div class="row-title">Bluetooth</div></div><button type="button" class="toggle on"></button></div></div>
+              <div class="group-title">Devices</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">WH-1000XM5</div><div class="row-desc">Connected · Audio</div></div><button type="button" class="btn"><span class="btn-ico disconnect" aria-hidden="true"></span> Disconnect</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">MX Master 3S</div><div class="row-desc">Connected · Mouse</div></div><button type="button" class="btn"><span class="btn-ico disconnect" aria-hidden="true"></span> Disconnect</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Pair a device</div></div><button type="button" class="btn accent"><span class="btn-ico pair" aria-hidden="true"></span> Pair</button></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Nearby</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="consequence" style="text-align:center;font-weight:600">2 connected · scanning nearby</div>
+                  <div class="rich-metric-row">
+                    <div class="rich-metric"><div class="n" style="font-size:13px">WH-1000XM5</div><div class="l">Audio · Connected</div></div>
+                    <div class="rich-metric"><div class="n" style="font-size:13px">MX Master 3S</div><div class="l">Mouse · Connected</div></div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Galaxy Buds</div><div class="row-desc">In range</div></div><span class="row-desc">Pair</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Keychron Q1</div><div class="row-desc">In range</div></div><span class="row-desc">Pair</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Adapter</div><div class="row-desc">Built-in</div></div><span class="chip active">On</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- CONNECTED DEVICES -->
+          <div class="panel split" data-panel="devices" hidden>
+            <div class="controls">
+              <div class="group-title">Linked</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Pixel 9</div><div class="row-desc">Phone · Online</div></div><button type="button" class="btn"><span class="btn-ico manage" aria-hidden="true"></span> Manage</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">iPad</div><div class="row-desc">Tablet · Last seen yesterday</div></div><button type="button" class="btn"><span class="btn-ico manage" aria-hidden="true"></span> Manage</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Link a device</div><div class="row-desc">Flux / phone pairing</div></div><button type="button" class="btn accent"><span class="btn-ico link" aria-hidden="true"></span> Link</button></div>
+              </div>
+              <p class="group-note">Phones and tablets linked through Flux.</p>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Devices</span></div>
+              <div class="preview-stage">
+                <div class="teach-preview">
+                  <div class="consequence">Linked devices can share clipboards, files, and unlock.</div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Pixel 9</div><div class="row-desc">Phone · Online</div></div><span class="row-desc">Ready</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">iPad</div><div class="row-desc">Tablet · Yesterday</div></div><span class="row-desc">Idle</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- SHARING -->
+          <div class="panel split" data-panel="sharing" hidden>
+            <div class="controls">
+              <div class="group-title">Sharing</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Nearby sharing</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Device name</div></div><span class="row-desc">Nocturne</span></div>
+                <div class="row nav"><div class="row-main"><div class="row-title">Share Sheet</div><div class="row-desc">Pin, hide, order</div></div><span class="chev">›</span></div>
+                <div class="row nav"><div class="row-main"><div class="row-title">Save shared files to</div><div class="row-desc">Downloads</div></div><span class="chev">›</span></div>
+                <div class="row nav"><div class="row-main"><div class="row-title">Transfer history</div></div><span class="chev">›</span></div>
+                <div class="row"><div class="row-main"><div class="row-title">Add a destination</div></div><button type="button" class="btn accent"><span class="btn-ico plus" aria-hidden="true"></span> Add</button></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Share Sheet</span></div>
+              <div class="preview-stage">
+                <div class="teach-preview">
+                  <div class="consequence">Nearby sharing is on. Choose what appears in the Share Sheet.</div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Files</div><div class="row-desc">Pinned</div></div></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Nearby</div><div class="row-desc">Pinned</div></div></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Mail</div><div class="row-desc">Available</div></div></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+        </div>
+
+      </main>
+    </div>
+  </div>
+  <script src="js/shell.js"></script>
+</body>
+</html>

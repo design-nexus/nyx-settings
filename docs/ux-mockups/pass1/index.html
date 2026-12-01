@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Settings — proposed IA</title>
+  <link rel="stylesheet" href="css/mock.css" />
+</head>
+<body class="index-page">
+  <div class="app">
+    <div class="header">
+      <div class="brand"><span class="brand-mark"></span><span class="brand-name">Settings</span></div>
+      <div class="search"><span class="search-ico" aria-hidden="true"></span><input placeholder="Search all settings (Ctrl+F)" /></div>
+      <div class="header-actions"><span class="win-dots"><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="notes">
+      <h1>Proposed Settings</h1>
+      <p class="lede">
+        Clickable mockup of the reorganized Settings app. This is the target IA for the revamp —
+        not a wireframe of today’s app.
+      </p>
+      <p style="margin:0 0 18px;display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+        <a class="btn primary" href="home.html"><span class="btn-ico open" aria-hidden="true"></span> Open Settings</a>
+        <a class="btn flat" href="before/home.html">Compare Before</a>
+        <a class="btn flat" href="home.html">Compare After</a>
+      </p>
+      <div class="rule">Use the <strong>Before / After</strong> tabs at the top of any page to compare this polish pass with the previous snapshot.</div>
+
+      <h2>Category map</h2>
+      <div class="page-links">
+        <a class="page-link" href="home.html"><strong>Home</strong><span>Glance · updates · quick actions</span></a>
+        <a class="page-link" href="accounts.html"><strong>Accounts</strong><span>You · Online · VPN · Users</span></a>
+        <a class="page-link" href="appearance.html"><strong>Appearance</strong><span>Theme · Window Style</span></a>
+        <a class="page-link" href="displays.html"><strong>Displays</strong><span>Displays · Night Light</span></a>
+        <a class="page-link" href="desktop.html"><strong>Desktop</strong><span>Bar · Dock · Switcher · CC · Notifications · Windows · Startup · Capture</span></a>
+        <a class="page-link" href="input.html"><strong>Input</strong><span>Keyboard · Mouse · Trackpad · Shortcuts</span></a>
+        <a class="page-link" href="network.html"><strong>Network</strong><span>Network · Wi-Fi · VPN · Bluetooth · Connected Devices · Sharing</span></a>
+        <a class="page-link" href="sound.html"><strong>Sound</strong><span>Output · mic · EQ</span></a>
+        <a class="page-link" href="power.html"><strong>Power</strong><span>Profiles · battery · lid · graphics</span></a>
+        <a class="page-link" href="security.html"><strong>Security</strong><span>Sign-in · Lock Screen</span></a>
+        <a class="page-link" href="apps.html"><strong>Apps &amp; Defaults</strong><span>Defaults · Software · Extensions</span></a>
+        <a class="page-link" href="ai.html"><strong>AI</strong><span>Assistant · Agents · AI Core</span></a>
+        <a class="page-link" href="storage.html"><strong>Storage</strong><span>Disks (manager) · Mounts</span></a>
+        <a class="page-link" href="system.html"><strong>System</strong><span>Time · Boot · Updates · Services · Printers · About</span></a>
+      </div>
+
+      <h2>Product rules (this design)</h2>
+      <div class="rule">Search opens the <em>setting</em> (deep-link), not only its category. Try “quota”, “format”, “wake word” in the header.</div>
+      <div class="rule">New features default to a drill-in on an existing tab. New sidebar categories are rare.</div>
+      <div class="rule">Extensions declare a real category (AI, Input, Power…). No Desktop dumping ground.</div>
+      <div class="rule">Right panes show <em>consequence</em> (theme, partition, EQ, who’s using AI Core) — not empty status lists.</div>
+      <div class="rule">Three agent roles, three names: <strong>Default agent</strong> (Apps shortcut) · <strong>New session agent</strong> (Agents) · <strong>Assistant’s coder</strong> (Assistant).</div>
+
+      <h2>Controls</h2>
+      <div class="rule">Switches, buttons, segmented controls, sliders, chips and fields follow <strong>Nyx Design 2.0</strong> (segment switch, field buttons, tall sliders).</div>
+      <p class="lede" style="margin-top:8px">Right panes are synthetic consequence previews (desk, gauges, partition map, AI Hub, EQ) — no live crops.</p>
+
+      <h2>Open questions</h2>
+      <ul>
+        <li>Agents extension category: live declares Desktop; this mockup puts it under <strong>AI</strong>.</li>
+        <li>How far drill-in stubs go before Rust implementation.</li>
+      </ul>
+    </div>
+  </div>
+  <script src="js/shell.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    SettingsMock.boot("");
+  });
+</script>
+</body>
+</html>

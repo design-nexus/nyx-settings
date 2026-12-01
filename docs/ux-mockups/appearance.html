@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Appearance — Settings mockup</title>
+  <link rel="stylesheet" href="css/mock.css" />
+  <style>.main,.page-head{--section:#bb9af7}</style>
+</head>
+<body data-boot="appearance">
+  <div class="app">
+    <div class="header">
+      <div class="brand"><span class="brand-mark"></span><span class="brand-name">Settings</span></div>
+      <div class="search"><span class="search-ico" aria-hidden="true"></span><input readonly placeholder="Search all settings (Ctrl+F)" /></div>
+      <div class="header-actions"><span class="win-dots"><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><nav class="sidebar-nav" data-nav></nav></aside>
+      <main class="main">
+        <header class="page-head">
+          <div class="kicker">Appearance</div>
+          <div class="page-head-row">
+            <h1 class="page-title" data-page-title>Theme</h1>
+            <button type="button" class="open-config">Open config</button>
+          </div>
+          <p class="page-about" data-page-about>Theme, wallpaper, and fonts.</p>
+          <div class="tabs" data-tabs="#panels">
+            <button type="button" class="tab active" data-tab="theme" data-title="Theme" data-about="Theme, wallpaper, and fonts.">Theme</button>
+            <button type="button" class="tab" data-tab="look" data-title="Window Style" data-about="Gaps, borders, glass, and motion.">Window Style</button>
+          </div>
+        </header>
+        <div class="page-body" id="panels">
+          <div class="panel split" data-panel="theme">
+            <div class="controls" data-main>
+              <div>
+                <div class="group-title">Theme</div>
+                <div class="theme-grid">
+                  <button type="button" class="theme on"><div class="sw"><div class="sw-inner" style="--sw-bg:#0d0e12;--sw-card:#191a22;--sw-accent:#4d9fff"><div class="desk"></div><div class="win"></div><div class="dots"><i style="background:#4d9fff"></i><i style="background:#bb9af7"></i><i style="background:#9ece6a"></i></div></div></div><div class="theme-name">Nyx Dark</div></button>
+                  <button type="button" class="theme"><div class="sw"><div class="sw-inner" style="--sw-bg:#1a1b26;--sw-card:#24283b;--sw-accent:#7aa2f7"><div class="desk"></div><div class="win"></div><div class="dots"><i style="background:#7aa2f7"></i><i style="background:#bb9af7"></i><i style="background:#9ece6a"></i></div></div></div><div class="theme-name">Catppuccin</div></button>
+                  <button type="button" class="theme"><div class="sw"><div class="sw-inner" style="--sw-bg:#f4f1ea;--sw-card:#fff;--sw-accent:#3d6fd4"><div class="desk"></div><div class="win"></div><div class="dots"><i style="background:#3d6fd4"></i><i style="background:#c45c6a"></i><i style="background:#5a9e6f"></i></div></div></div><div class="theme-name">Nyx Light</div></button>
+                  <button type="button" class="theme"><div class="sw"><div class="sw-inner" style="--sw-bg:#282a36;--sw-card:#44475a;--sw-accent:#bd93f9"><div class="desk"></div><div class="win"></div><div class="dots"><i style="background:#bd93f9"></i><i style="background:#ff79c6"></i><i style="background:#50fa7b"></i></div></div></div><div class="theme-name">Dracula</div></button>
+                  <button type="button" class="theme"><div class="sw"><div class="sw-inner" style="--sw-bg:#1a1b26;--sw-card:#24283b;--sw-accent:#7aa2f7"><div class="desk"></div><div class="win"></div><div class="dots"><i style="background:#7aa2f7"></i><i style="background:#bb9af7"></i><i style="background:#7dcfff"></i></div></div></div><div class="theme-name">Tokyo Night</div></button>
+                </div>
+                <div style="margin-top:10px;display:flex;gap:8px"><button type="button" class="btn"><span class="btn-ico install" aria-hidden="true"></span> Install</button><button type="button" class="btn"><span class="btn-ico install" aria-hidden="true"></span> Import</button></div>
+              </div>
+              <div>
+                <div class="group-title">Wallpaper</div>
+                <div class="card"><div class="wall"><div class="wall-thumb"></div><div class="row-main"><div class="row-title">Current</div><div class="row-desc">From theme</div></div><button type="button" class="btn"><span class="btn-ico choose" aria-hidden="true"></span> Choose</button></div></div>
+              </div>
+              <div>
+                <div class="group-title">Fonts &amp; icons</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Interface font</div></div><select class="select"><option>Inter Regular 11</option></select></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Monospace font</div></div><select class="select"><option>JetBrains Mono</option></select></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Icons</div></div><select class="select"><option>Follow the theme</option></select></div>
+                </div>
+              </div>
+              <div class="card">
+                <div class="row nav" data-open="follow-theme"><div class="row-main"><div class="row-title">Apps follow the theme</div><div class="row-desc">Not set up</div></div><span class="chev">›</span></div>
+                <div class="row nav" data-open="app-themes"><div class="row-main"><div class="row-title">Themes and app themes</div><div class="row-desc">Library, install, per-app</div></div><span class="chev">›</span></div>
+                <div class="row nav" data-open="settings-win"><div class="row-main"><div class="row-title">Settings window and defaults</div><div class="row-desc">Density, titlebars, window controls</div></div><span class="chev">›</span></div>
+              </div>
+            </div>
+            <div class="subpanel" data-sub="follow-theme">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">Apps follow the theme</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Follow the desktop theme</div></div><button type="button" class="toggle"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Set up</div><div class="row-desc">Install theme bridge</div></div><button type="button" class="btn primary"><span class="btn-ico setup" aria-hidden="true"></span> Set up</button></div>
+              </div>
+            </div>
+            <div class="subpanel" data-sub="settings-win">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">Settings window and defaults</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Density</div></div><select class="select"><option>Comfortable</option><option>Compact</option></select></div>
+                <div class="row"><div class="row-main"><div class="row-title">Own titlebars</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Window controls</div></div><button type="button" class="btn"><span class="btn-ico edit" aria-hidden="true"></span> Edit</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Reset this window’s theme</div></div><button type="button" class="btn"><span class="btn-ico reset" aria-hidden="true"></span> Reset</button></div>
+              </div>
+            </div>
+            <div class="subpanel" data-sub="app-themes">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">App themes</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Follow the desktop theme</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Files</div></div><button type="button" class="btn"><span class="btn-ico change" aria-hidden="true"></span> Change</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Install a theme</div></div><button type="button" class="btn accent"><span class="btn-ico install" aria-hidden="true"></span> Install</button></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Desktop</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="desk-scene" data-theme-preview>
+                    <div class="desk-wallpaper"></div>
+                    <div class="desk-bar"><span>Files</span><span>Browser</span><span class="grow"></span><span>9:41</span></div>
+                    <div class="desk-win primary"><div class="dw-title">Settings</div><div class="dw-body"></div></div>
+                    <div class="desk-win secondary"><div class="dw-title">Terminal</div><div class="dw-body mono"></div></div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Theme</div></div><span class="chip active">Nyx Dark</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Wallpaper</div></div><span class="row-desc">From theme</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="panel split" data-panel="look" hidden>
+            <div class="controls">
+              <div><div class="group-title">Spacing</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Inner gaps</div><div class="row-desc">Between windows</div></div><div class="slider"><div class="track"><div class="fill" style="width:5%"></div><div class="thumb" style="left:5%"></div></div><span class="val">0 px</span></div></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Outer gaps</div><div class="row-desc">At the screen edge</div></div><div class="slider"><div class="track"><div class="fill" style="width:5%"></div><div class="thumb" style="left:5%"></div></div><span class="val">0 px</span></div></div>
+                </div>
+              </div>
+              <div><div class="group-title">Borders &amp; corners</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Border width</div></div><div class="slider"><div class="track"><div class="fill" style="width:5%"></div><div class="thumb" style="left:5%"></div></div><span class="val">0 px</span></div></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Corner rounding</div></div><div class="slider"><div class="track"><div class="fill" style="width:5%"></div><div class="thumb" style="left:5%"></div></div><span class="val">0 px</span></div></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Resize from borders</div></div><button type="button" class="toggle on"></button></div>
+                </div>
+              </div>
+              <div><div class="group-title">Glass &amp; shadow</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Unfocused windows</div></div><div class="slider"><div class="track"><div class="fill" style="width:100%"></div><div class="thumb" style="left:100%"></div></div><span class="val">100%</span></div></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Blur behind windows</div></div><button type="button" class="toggle"></button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Shadows</div></div><button type="button" class="toggle"></button></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">Blur, shadow and cursor</div></div><span class="chev">›</span></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">Animations</div></div><span class="row-desc" style="margin:0 8px 0 auto">On</span><span class="chev">›</span></div>
+                </div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Windows</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="look-scene">
+                    <div class="look-win a"><div class="lt">Focused</div></div>
+                    <div class="look-win b"><div class="lt">Unfocused</div></div>
+                  </div>
+                  <div class="rich-card" data-look-stats>
+                    <div class="row"><div class="row-main"><div class="row-title">Gaps</div></div><span class="row-desc" data-look-gaps>0 px</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Corners</div></div><span class="row-desc" data-look-corners>0 px</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Blur</div></div><span class="chip" data-look-blur>Off</span></div>
+                  </div>
+                </div>
+              </div>
+              <div data-chips data-look-presets style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px">
+                <button type="button" class="chip active" data-gaps="0" data-corners="0" data-blur="Off">Default</button>
+                <button type="button" class="chip" data-gaps="2" data-corners="0" data-blur="Off">Tight</button>
+                <button type="button" class="chip" data-gaps="12" data-corners="8" data-blur="Off">Airy</button>
+                <button type="button" class="chip" data-gaps="8" data-corners="12" data-blur="Soft">Soft</button>
+                <button type="button" class="chip" data-gaps="10" data-corners="14" data-blur="On">Glass</button>
+                <button type="button" class="chip" data-gaps="0" data-corners="0" data-blur="Off">Flat</button>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="js/shell.js"></script>
+  <script>
+    document.querySelectorAll(".theme").forEach(function (t) {
+      t.addEventListener("click", function () {
+        document.querySelectorAll(".theme").forEach(function (x) { x.classList.remove("on"); });
+        t.classList.add("on");
+      });
+    });
+    var lookChips = document.querySelector("[data-look-presets]");
+    if (lookChips) {
+      lookChips._onChip = function (c) {
+        var gaps = document.querySelector("[data-look-gaps]");
+        var corners = document.querySelector("[data-look-corners]");
+        var blur = document.querySelector("[data-look-blur]");
+        var scene = document.querySelector(".look-scene");
+        if (gaps) gaps.textContent = (c.getAttribute("data-gaps") || "0") + " px";
+        if (corners) corners.textContent = (c.getAttribute("data-corners") || "0") + " px";
+        if (blur) {
+          blur.textContent = c.getAttribute("data-blur") || "Off";
+          blur.classList.toggle("active", (c.getAttribute("data-blur") || "Off") !== "Off");
+        }
+        if (scene) {
+          var g = Number(c.getAttribute("data-gaps") || 0);
+          var r = Number(c.getAttribute("data-corners") || 0);
+          scene.style.setProperty("--look-gap", g + "px");
+          scene.style.setProperty("--look-radius", r + "px");
+          scene.classList.toggle("blur-on", (c.getAttribute("data-blur") || "Off") !== "Off");
+        }
+      };
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI — Settings mockup</title>
+  <link rel="stylesheet" href="css/mock.css" />
+  <style>.main,.page-head{--section:#7dcfff}</style>
+</head>
+<body data-boot="ai">
+  <div class="app">
+    <div class="header">
+      <div class="brand"><span class="brand-mark"></span><span class="brand-name">Settings</span></div>
+      <div class="search"><span class="search-ico" aria-hidden="true"></span><input readonly placeholder="Search all settings (Ctrl+F)" /></div>
+      <div class="header-actions"><span class="win-dots"><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="body">
+      <aside class="sidebar"><nav class="sidebar-nav" data-nav></nav></aside>
+      <main class="main">
+        <header class="page-head">
+          <div class="kicker">AI</div>
+          <div class="page-head-row">
+            <h1 class="page-title" data-page-title>Assistant</h1>
+            <button type="button" class="open-config">Open config</button>
+          </div>
+          <p class="page-about" data-page-about>Nyx Assistant — talk, permissions, and how it works.</p>
+          <div class="tabs" data-tabs="#panels">
+            <button type="button" class="tab active" data-tab="assistant" data-title="Assistant" data-about="Nyx Assistant — talk, permissions, and how it works.">Assistant</button>
+            <button type="button" class="tab" data-tab="agents" data-title="Agents" data-about="Coding agents: notifications, default agent, quotas.">Agents</button>
+            <button type="button" class="tab" data-tab="core" data-title="AI Core" data-about="Nyx AI Core: memory, coding tools, and models.">AI Core</button>
+          </div>
+        </header>
+        <div class="page-body" id="panels">
+          <!-- ASSISTANT -->
+          <div class="panel split" data-panel="assistant">
+            <div class="controls" data-main>
+              <div>
+                <div class="group-title">Assistant</div>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Nyx Assistant</div></div><button type="button" class="toggle on"></button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Wake word</div></div><button type="button" class="toggle"></button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Push to talk</div><div class="row-desc">Super+Space hold</div></div><button type="button" class="toggle on"></button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Works on its own</div><div class="row-desc">How much it does without asking</div></div>
+                    <select class="select"><option>Assisted</option><option>Autonomous</option><option>Manual</option></select></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">More</div>
+                <div class="card">
+                  <div class="row nav" data-open="aura"><div class="row-main"><div class="row-title">Aura</div><div class="row-desc">Look and presence</div></div><span class="chev">›</span></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">Voice</div><div class="row-desc">Mic, speaker, speech</div></div><span class="chev">›</span></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">Permissions</div><div class="row-desc">What it may do</div></div><span class="chev">›</span></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">Activity</div><div class="row-desc">Approvals and history</div></div><span class="chev">›</span></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">Performance</div><div class="row-desc">Latency and memory</div></div><span class="chev">›</span></div>
+                  <div class="row nav"><div class="row-main"><div class="row-title">Language model</div><div class="row-desc">Uses AI Core models</div></div><span class="chev">›</span></div>
+                  <div class="row nav" data-open="asst-coder"><div class="row-main"><div class="row-title">Assistant’s coder</div><div class="row-desc">Which harness Assistant starts for coding help</div></div><span class="chev">›</span></div>
+                </div>
+              </div>
+              <p class="group-note">Language model and coding helper are separate from Agents and app defaults.</p>
+            </div>
+            <div class="subpanel" data-sub="asst-coder">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">Assistant’s coder</div>
+                            <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">When you ask for coding help</div></div>
+                  <select class="select"><option>cursor-agent</option><option>claude</option><option>None</option></select></div>
+              </div>
+            </div>
+            <div class="subpanel" data-sub="aura">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">Aura</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Aura border</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Movement</div></div><select class="select"><option>Flow</option><option>Still</option></select></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Assistant</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="rich-hero">
+                    <div style="width:110px;height:110px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#7dcfff,#1a3a50);box-shadow:0 0 50px rgba(125,207,255,.35)"></div>
+                    <div class="big">Listening off</div>
+                    <div class="sub">Push-to-talk or wake word</div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Model</div></div><span class="row-desc">From AI Core</span></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Permissions</div></div><span class="chip active">Limited</span></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- AGENTS — from nyx-agents settings extension -->
+          <div class="panel split" data-panel="agents" hidden>
+            <div class="controls">
+              <div>
+                <div class="group-title">Notifications</div>
+                <p class="group-note">Agents that end unexpectedly are included; the session on screen is not notified about.</p>
+                <div class="card">
+                  <div class="row">
+                    <div class="row-main">
+                      <div class="row-title">Notify when an agent needs you</div>
+                      <div class="row-desc">Approvals, finished turns, errors</div>
+                    </div>
+                    <button type="button" class="toggle on"></button>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">New sessions</div>
+                <p class="group-note">Change the folder in Agents (Ctrl+,).</p>
+                <div class="card">
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">New session agent</div><div class="row-desc">Listed first when you start a session in Agents</div></div>
+                    <select class="select"><option>Last used</option><option>Claude Code</option><option>Codex</option><option>Cursor</option><option>Grok Build</option></select>
+                  </div>
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">Folder</div><div class="row-desc">~/Projects</div></div>
+                    <span class="row-desc">In Agents</span>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Quotas in the AI Hub</div>
+                <p class="group-note">Checked every few minutes while on. Sign-ins stay in the session manager and go only to that provider.</p>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Claude Code</div><div class="row-desc">Asks Anthropic with Claude Code’s sign-in</div></div><button type="button" class="toggle on"></button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Codex</div><div class="row-desc">OpenAI via codex app-server · no model calls</div></div><button type="button" class="toggle on"></button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Grok Build</div><div class="row-desc">Read only · sign-in never renewed here</div></div><button type="button" class="toggle"></button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Cursor</div><div class="row-desc">Asks Cursor with its own sign-in</div></div><button type="button" class="toggle"></button></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Antigravity</div><div class="row-desc">Runs agy -p /usage</div></div><button type="button" class="toggle"></button></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Agents on this computer</div>
+                <p class="group-note">Found on PATH and in mise installs. Shims are never run.</p>
+                <div class="card">
+                  <div class="row"><div class="row-main"><div class="row-title">Claude Code</div><div class="row-desc">1.0.77 · status · resume · subagents</div></div></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Codex</div><div class="row-desc">Installed · status · resume</div></div></div>
+                  <div class="row"><div class="row-main"><div class="row-title">Cursor</div><div class="row-desc">Installed · status</div></div></div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Terminal</div>
+                <div class="card">
+                  <div class="row nav" onclick="location.href='appearance.html'">
+                    <div class="row-main"><div class="row-title">Font</div><div class="row-desc">System monospace · change under Appearance</div></div>
+                    <span class="chev">›</span>
+                  </div>
+                </div>
+              </div>
+              <div class="cross-links">
+                <a class="btn flat accent" href="#"><span class="btn-ico external" aria-hidden="true"></span> Open in AI Hub</a>
+                <span class="row-desc">Quotas and live sessions also show on the bar</span>
+              </div>
+              <p class="group-note">Changes here stay in sync with AI Hub.</p>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Session manager</span>
+                <button type="button" class="btn flat">Open in AI Hub</button>
+              </div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="rich-hero">
+                    <div class="big" style="font-size:18px">Running</div>
+                    <div class="sub">Starts when Agents opens</div>
+                  </div>
+                  <div class="rich-metric-row">
+                    <div class="rich-metric"><div class="n">1</div><div class="l">Working</div></div>
+                    <div class="rich-metric"><div class="n">1</div><div class="l">Blocked</div></div>
+                    <div class="rich-metric"><div class="n">3</div><div class="l">Installed</div></div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Claude Code · nyx-agents</div><div class="row-desc">Blocked · permission</div></div></div>
+                    <div class="row"><div class="row-main"><div class="row-title">Quotas in AI Hub</div><div class="row-desc">Claude · Codex on</div></div></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- AI CORE — from nyx-ai / local-ai Settings pages -->
+          <div class="panel split" data-panel="core" hidden>
+            <div class="controls" data-main>
+              <div class="card">
+                <div class="row">
+                  <div class="row-main">
+                    <div class="row-title">Nyx AI Core</div>
+                    <div class="row-desc">Running · llama.cpp release</div>
+                  </div>
+                  <button type="button" class="btn"><span class="btn-ico restart" aria-hidden="true"></span> Restart</button>
+                </div>
+                <div class="row">
+                  <div class="row-main"><div class="row-title">gemma-2-9b</div><div class="row-desc">Loaded · answering</div></div>
+                  <button type="button" class="btn"><span class="btn-ico eject" aria-hidden="true"></span> Unload</button>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Memory</div>
+                <div class="card">
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">Models kept loaded</div></div>
+                    <div class="seg">
+                      <button type="button" class="active">1</button>
+                      <button type="button">2</button>
+                      <button type="button">3</button>
+                      <button type="button">4</button>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">Unload an unused model after</div></div>
+                    <select class="select"><option>15 minutes</option><option>5 minutes</option><option>1 hour</option><option>Never</option></select>
+                  </div>
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">Battery saver</div><div class="row-desc">Unload sooner on battery</div></div>
+                    <button type="button" class="toggle"></button>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Coding tools</div>
+                <div class="card">
+                  <div class="row">
+                    <div class="row-main">
+                      <div class="row-title">OpenAI-compatible API</div>
+                      <div class="row-desc">Tools on this computer that speak the OpenAI API</div>
+                    </div>
+                    <button type="button" class="toggle"></button>
+                  </div>
+                  <div class="row">
+                    <div class="row-main"><div class="row-title">Listen address</div><div class="row-desc">Off until the API is on</div></div>
+                    <span class="row-desc">127.0.0.1:8080</span>
+                  </div>
+                </div>
+              </div>
+              <div class="card">
+                <div class="row nav" data-open="app-models">
+                  <div class="row-main">
+                    <div class="row-title">Which model each app uses</div>
+                    <div class="row-desc">Chat · Assistant · Search · Coding tools</div>
+                  </div>
+                  <span class="chev">›</span>
+                </div>
+                <div class="row nav" data-open="model-updates">
+                  <div class="row-main">
+                    <div class="row-title">Model updates</div>
+                    <div class="row-desc">Automatic</div>
+                  </div>
+                  <span class="chev">›</span>
+                </div>
+                <div class="row nav" data-open="models-lib">
+                  <div class="row-main">
+                    <div class="row-title">Models</div>
+                    <div class="row-desc">Download, update, remove</div>
+                  </div>
+                  <span class="chev">›</span>
+                </div>
+              </div>
+              <p class="group-note">Models run on this computer.</p>
+            </div>
+            <div class="subpanel" data-sub="app-models">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">Default models</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Chat</div></div><select class="select"><option>gemma-2-9b</option><option>None</option></select></div>
+                <div class="row"><div class="row-main"><div class="row-title">Assistant</div></div><select class="select"><option>gemma-2-9b</option></select></div>
+                <div class="row"><div class="row-main"><div class="row-title">Search &amp; knowledge</div></div><select class="select"><option>None</option></select></div>
+                <div class="row"><div class="row-main"><div class="row-title">Coding tools</div></div><select class="select"><option>qwen-coder</option></select></div>
+              </div>
+            </div>
+            <div class="subpanel" data-sub="model-updates">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">Model updates</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Automatic</div></div><button type="button" class="toggle on"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Tell me</div></div><button type="button" class="toggle"></button></div>
+                <div class="row"><div class="row-main"><div class="row-title">Off</div></div><button type="button" class="toggle"></button></div>
+              </div>
+            </div>
+            <div class="subpanel" data-sub="models-lib">
+              <button type="button" class="btn flat back" data-back><span class="btn-ico back" aria-hidden="true"></span> Back</button>
+              <div class="group-title">Models</div>
+              <div class="card">
+                <div class="row"><div class="row-main"><div class="row-title">Search or paste Hugging Face</div></div><input class="select" style="min-width:180px" placeholder="org/repo:QUANT" readonly /></div>
+                <div class="row"><div class="row-main"><div class="row-title">gemma-2-9b</div><div class="row-desc">In use · 5.4 GB</div></div><button type="button" class="btn"><span class="btn-ico manage" aria-hidden="true"></span> Manage</button></div>
+                <div class="row"><div class="row-main"><div class="row-title">qwen-coder</div><div class="row-desc">On disk</div></div><button type="button" class="btn"><span class="btn-ico manage" aria-hidden="true"></span> Manage</button></div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top"><span class="preview-label">Who’s using it</span></div>
+              <div class="preview-stage">
+                <div class="rich-preview">
+                  <div class="rich-metric-row">
+                    <div class="rich-metric"><div class="n">On</div><div class="l">AI Core</div></div>
+                    <div class="rich-metric"><div class="n">1</div><div class="l">Loaded</div></div>
+                    <div class="rich-metric"><div class="n">5.4</div><div class="l">GB</div></div>
+                  </div>
+                  <div class="route-preview" style="padding:0;height:auto">
+                    <div class="route-step"><span class="dot"></span><div class="row-main"><div class="row-title">Nyx Assistant</div><div class="row-desc">Role · assistant</div></div></div>
+                    <div class="route-step"><span class="dot"></span><div class="row-main"><div class="row-title">Nyx AI Core</div><div class="row-desc">Holding gemma-2-9b</div></div></div>
+                    <div class="route-step"><span class="dot"></span><div class="row-main"><div class="row-title">Coding tools API</div><div class="row-desc">Off</div></div></div>
+                  </div>
+                  <div class="rich-card">
+                    <div class="row"><div class="row-main"><div class="row-title">Memory</div></div><div class="storage-bar" style="flex:1;max-width:140px;margin:0"><i style="width:45%"></i></div></div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="js/shell.js"></script>
+</body>
+</html>

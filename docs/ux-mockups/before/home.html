@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home — Settings mockup</title>
+  <link rel="stylesheet" href="css/mock.css" />
+  <style>.main,.page-head{--section:#4d9fff}</style>
+</head>
+<body data-boot="home">
+  <div class="app">
+    <div class="header">
+      <div class="brand"><span class="brand-mark"></span><span class="brand-name">Settings</span></div>
+      <div class="search"><span>⌕</span><input readonly placeholder="Search all settings (Ctrl+F)" /></div>
+      <div class="header-actions"><span class="win-dots"><i></i><i></i><i></i></span></div>
+    </div>
+    <div class="body">
+      <aside class="sidebar">
+        <nav class="sidebar-nav" data-nav></nav>
+        
+      </aside>
+      <main class="main">
+        <header class="page-head">
+          <div class="kicker">Overview</div>
+          <div class="page-head-row"><h1 class="page-title">Home</h1></div>
+          <p class="page-about">This computer at a glance, and what needs you.</p>
+        </header>
+        <div class="page-body">
+          <div class="home-grid">
+            <div class="controls">
+              <div>
+                <div class="group-title">Needs you</div>
+                <div class="banner"><strong>A firmware update is ready</strong><span class="row-desc" style="margin:0">UEFI dbx</span><span class="chev">›</span></div>
+              </div>
+              <div class="hero">
+                <div class="logo"></div>
+                <div style="flex:1;min-width:0">
+                  <div class="host">Nocturne</div>
+                  <div class="model">ASUS ROG Zephyrus G16 GA605WI</div>
+                </div>
+                <button type="button" class="badge"><b>1</b><span>update</span></button>
+                <button type="button" class="btn flat">About</button>
+              </div>
+              <div class="facts" style="grid-template-columns:1fr 1fr 1fr">
+                <div><div class="fact-k">System</div><div class="fact-v">NyxOS 0.1.0</div></div>
+                <div><div class="fact-k">Kernel</div><div class="fact-v">6.18.62</div></div>
+                <div><div class="fact-k">Processor</div><div class="fact-v">AMD Ryzen AI 9</div></div>
+                <div><div class="fact-k">Memory</div><div class="fact-v">30.5 GB</div></div>
+                <div><div class="fact-k">Hyprland</div><div class="fact-v">v0.57.2</div></div>
+                <div><div class="fact-k">Up for</div><div class="fact-v">9 h 34 min</div></div>
+              </div>
+              <div>
+                <div class="group-title">Power</div>
+                <div class="choice-grid" data-choice>
+                  <button type="button" class="choice-card" onclick="location.href='power.html'"><span class="cc-name">Quiet</span><span class="cc-about">Cooler</span></button>
+                  <button type="button" class="choice-card"><span class="cc-name">Balanced</span><span class="cc-about">Everyday</span></button>
+                  <button type="button" class="choice-card on"><span class="cc-name">Fast</span><span class="cc-about">In use</span></button>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">NyxOS</div>
+                <div class="hm-upd">
+                  <span class="hm-upd-icon" aria-hidden="true"></span>
+                  <div class="hm-upd-text">
+                    <div class="hm-upd-title"><b>1 update</b> · Generation 34 → 35</div>
+                    <div class="hm-upd-desc">System package · checked just now</div>
+                  </div>
+                  <button type="button" class="btn primary">
+                    <span class="btn-ico download" aria-hidden="true"></span>
+                    Update
+                  </button>
+                </div>
+              </div>
+              <div>
+                <div class="group-title">Quick actions</div>
+                <div class="action-grid">
+                  <button type="button" class="action-tile"><span class="at-icon"></span>Lock</button>
+                  <button type="button" class="action-tile danger"><span class="at-icon"></span>Restart</button>
+                  <button type="button" class="action-tile danger"><span class="at-icon"></span>Shut down</button>
+                </div>
+              </div>
+            </div>
+            <aside class="preview">
+              <div class="preview-top">
+                <span class="preview-label">Right now</span>
+                <span class="preview-caption" style="margin:0">Last minute</span>
+              </div>
+              <div class="preview-stage">
+                <div class="rich-preview home-activity">
+                  <div class="gauges">
+                    <div class="gauge"><div class="ring" style="--p:28%"><span>28%</span></div><div class="gauge-t">CPU</div><div class="gauge-d">2.1 GHz</div></div>
+                    <div class="gauge"><div class="ring" style="--p:41%"><span>41%</span></div><div class="gauge-t">Memory</div><div class="gauge-d">12.6 GB</div></div>
+                    <div class="gauge"><div class="ring" style="--p:62%"><span>62%</span></div><div class="gauge-t">GPU</div><div class="gauge-d">Idle</div></div>
+                    <div class="gauge"><div class="ring" style="--p:18%"><span>18%</span></div><div class="gauge-t">Disk</div><div class="gauge-d">nvme0</div></div>
+                    <div class="gauge"><div class="ring" style="--p:74%"><span>74%</span></div><div class="gauge-t">Battery</div><div class="gauge-d">Fast</div></div>
+                  </div>
+                  <div class="chart-card">
+                    <div class="chart-head"><span class="chart-title">CPU</span><span class="chart-meta">60 s</span></div>
+                    <div class="spark"><svg viewBox="0 0 200 64" preserveAspectRatio="none"><polyline fill="none" stroke="var(--accent)" stroke-width="2" points="0,48 20,40 40,44 60,28 80,36 100,22 120,30 140,18 160,26 180,14 200,20"/></svg></div>
+                  </div>
+                  <div class="chart-card">
+                    <div class="chart-head"><span class="chart-title">Storage</span><span class="chart-meta">1.8 TB free of 2.0 TB</span></div>
+                    <div class="storage-bar"><i style="width:9%"></i></div>
+                    <div style="margin-top:10px;font-size:13px;color:var(--dim)">Firmware update waiting · Generation 34</div>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="js/shell.js"></script>
+</body>
+</html>

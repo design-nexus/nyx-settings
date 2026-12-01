@@ -114,7 +114,9 @@ pub fn has_aura() -> bool {
 }
 
 pub fn has_slash() -> bool {
-    support().has_core("Slash") && cmd::output(&["asusctl", "slash", "get"]).is_some_and(|t| t.contains("Slash LED"))
+    support().has_core("Slash")
+        && (aura_path().and_then(|p| busctl_get(&p, "xyz.ljones.Slash", "Enabled")).is_some()
+            || cmd::output(&["asusctl", "slash", "get"]).is_some_and(|t| t.contains("Slash LED")))
 }
 
 pub fn has_anime() -> bool {
@@ -461,14 +463,35 @@ pub fn parse_slash(text: &str) -> Slash {
 }
 
 pub fn slash() -> Slash {
+    if let Some(p) = aura_path()
+        && let Some(enabled) = busctl_get(&p, "xyz.ljones.Slash", "Enabled")
+    {
+        let b = |prop: &str| busctl_get(&p, "xyz.ljones.Slash", prop).is_some_and(|v| v == "true");
+        let n = |prop: &str| busctl_get(&p, "xyz.ljones.Slash", prop).and_then(|v| v.parse::<u32>().ok()).unwrap_or(0);
+        let mode_idx = n("Mode") as usize;
+        let modes = slash_modes();
+        let mode = modes.get(mode_idx).cloned().unwrap_or_default();
+        return Slash {
+            enabled: enabled == "true",
+            brightness: n("Brightness"),
+            interval: n("Interval"),
+            mode,
+            on_boot: b("ShowOnBoot"),
+            on_shutdown: b("ShowOnShutdown"),
+            on_sleep: b("ShowOnSleep"),
+            on_battery: b("ShowOnBattery"),
+            battery_warning: b("ShowBatteryWarning"),
+        };
+    }
     cmd::output(&["asusctl", "slash", "get"]).map(|t| parse_slash(&t)).unwrap_or_default()
 }
 
 pub fn slash_modes() -> Vec<String> {
-    cmd::output(&["asusctl", "slash", "list"])
-        .unwrap_or_default()
-        .lines()
-        .map(str::trim)
+    let raw = cmd::output(&["asusctl", "slash", "--list"])
+        .or_else(|| cmd::output(&["asusctl", "slash", "list"]))
+        .unwrap_or_default();
+    raw.lines()
+        .map(|l| l.trim().trim_matches('"'))
         .filter(|l| !l.is_empty())
         .map(String::from)
         .collect()
