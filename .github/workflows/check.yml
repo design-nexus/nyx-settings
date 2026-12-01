@@ -45,5 +45,5 @@ jobs:
           name: nyxos
       - name: Build and test the NyxOS package
         run: |
-          nix build --print-build-logs "github:nyxos-project/nyx-packages#nyx-settings" \
+          nix build --print-build-logs "github:design-nexus/nyx-packages#nyx-settings" \
             --override-input nyx-settings "path:$GITHUB_WORKSPACE"
