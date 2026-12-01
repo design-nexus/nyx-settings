@@ -14,7 +14,7 @@ nyxos = []
 
 [dependencies]
 nyx-cloud = { git = "https://github.com/design-nexus/nyx-cloud.git", rev = "a65d14cce64bc0cbce1a8ecfa711fae8a0290835" }
-nyx-system-proto = { git = "https://github.com/nyxos-project/nyx-system.git", rev = "3f3c454cdf34cfce571a5ff3802a25817e9301f9" }
+nyx-system-proto = { git = "https://github.com/design-nexus/nyx-system.git", rev = "3f3c454cdf34cfce571a5ff3802a25817e9301f9" }
 nyx-core = { git = "https://github.com/design-nexus/nyx-core.git", rev = "a258c315f056ac649586fdb55e98613056221411" }
 nyx-actions = { git = "https://github.com/design-nexus/nyx-core.git", rev = "a258c315f056ac649586fdb55e98613056221411", default-features = false }
 nyx-ui = { git = "https://github.com/design-nexus/nyx-design.git", rev = "914b14ec5574ca04cbb985b571cfbfb0a42aae15" }
@@ -43,7 +43,7 @@ nyx-capability = { git = "https://github.com/design-nexus/nyx-core.git", rev = "
 nyx-devices = { git = "https://github.com/design-nexus/nyx-core.git", rev = "a258c315f056ac649586fdb55e98613056221411" }
 # Flux's fluxd as Nyx's device model (Nyx Connect), for Connected Devices.
 nyx-connect = { git = "https://github.com/design-nexus/nyx-core.git", rev = "a258c315f056ac649586fdb55e98613056221411" }
-nyx-config = { git = "https://github.com/nyxos-project/nyx-system.git", rev = "3f3c454cdf34cfce571a5ff3802a25817e9301f9" }
+nyx-config = { git = "https://github.com/design-nexus/nyx-system.git", rev = "3f3c454cdf34cfce571a5ff3802a25817e9301f9" }
 
 [dev-dependencies]
 tempfile = "3"

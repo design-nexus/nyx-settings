@@ -3,7 +3,7 @@
 How Nyx Settings and the desktop's components decide what a setting is, what shows,
 and what happens to a device's settings when it's unplugged. Handoff 09 set this up;
 the audit behind it is in
-[nyxos/docs/audit](https://github.com/nyxos-project/nyxos/tree/main/docs/audit)
+[nyxos/docs/audit](https://github.com/design-nexus/nyxos/tree/main/docs/audit)
 (`settings-audit.md`, `desktop-defaults.md`).
 
 ## Who owns what
